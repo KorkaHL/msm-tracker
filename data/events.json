@@ -35144,6 +35144,42 @@
    "url": "https://mysingingmonsters.fandom.com/wiki/History/2026"
   },
   {
+   "confidence": 1.0,
+   "description": "The fifteenth Festival of Yay will be celebrated.",
+   "end": "2026-12-10T00:00:00Z",
+   "first_seen": "2026-11-28T17:34:40Z",
+   "id": "hist-2026-12-09-9c0b0f",
+   "kind": "seasonal",
+   "monsters": [],
+   "open_ended": true,
+   "precision": "day",
+   "series": "festival-of-yay",
+   "source": "history:2026",
+   "start": "2026-12-09T00:00:00Z",
+   "status": "announced",
+   "tags": [],
+   "title": "Festival of Yay",
+   "url": "https://mysingingmonsters.fandom.com/wiki/History/2026"
+  },
+  {
+   "confidence": 1.0,
+   "description": "The fourth Festival of Yay Junior will be celebrated.",
+   "end": "2026-12-10T00:00:00Z",
+   "first_seen": "2026-11-28T17:34:40Z",
+   "id": "hist-2026-12-09-397c15",
+   "kind": "seasonal",
+   "monsters": [],
+   "open_ended": true,
+   "precision": "day",
+   "series": "festival-of-yay-junior",
+   "source": "history:2026",
+   "start": "2026-12-09T00:00:00Z",
+   "status": "announced",
+   "tags": [],
+   "title": "Festival of Yay Junior",
+   "url": "https://mysingingmonsters.fandom.com/wiki/History/2026"
+  },
+  {
    "announced_at": "2026-11-20T20:01:25Z",
    "confidence": 1.0,
    "description": "It's REAL! The anticipated new Clubbox Act, \"Albuquirky!\" is heading to stage December 9th 🤩 Keep a close eye on our socials in the coming weeks for more teasers and clues on this upcoming Act 👀@alfredyankovic #mysingingmonsters #weirdal #weirdalyankovic #alyankovic #gaming",
@@ -35163,28 +35199,78 @@
    "url": "https://bsky.app/profile/mysingingmonsters.com/post/3n2reus3hwb2z"
   },
   {
-   "confidence": 0.7,
-   "description": "",
-   "end": "2027-01-08T00:00:00Z",
-   "first_seen": "1970-01-01T00:00:00Z",
-   "id": "festival-of-yay-junior-2026-12-10-pred",
-   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/a/ae/Yool_%28Young%29.png/revision/latest/scale-to-width-down/600?cb=20241030210839",
-   "kind": "seasonal",
-   "monsters": [
-    "Yool/DoF"
-   ],
-   "parent": "",
+   "confidence": 1.0,
+   "description": "New Creator Month Decorations, profile cards, avatars, frames, and phrases will be released.",
+   "end": "2026-12-10T00:00:00Z",
+   "first_seen": "2026-11-28T17:34:40Z",
+   "id": "hist-2026-12-09-ac3081",
+   "kind": "other",
+   "monsters": [],
+   "open_ended": true,
    "precision": "day",
-   "section": "History",
-   "series": "festival-of-yay-junior",
-   "source": "prediction:3y,spread=5d",
-   "start": "2026-12-10T00:00:00Z",
-   "status": "predicted",
+   "series": "new-creator-month-decorations-profile-cards-avatars-frames-a",
+   "source": "history:2026",
+   "start": "2026-12-09T00:00:00Z",
+   "status": "announced",
+   "tags": [],
+   "title": "New Creator Month Decorations, profile cards, avatars, frames, and phrases will be release",
+   "url": "https://mysingingmonsters.fandom.com/wiki/History/2026"
+  },
+  {
+   "confidence": 1.0,
+   "description": "A new Epic Monster will be released.",
+   "end": "2026-12-10T00:00:00Z",
+   "first_seen": "2026-11-28T17:34:40Z",
+   "id": "hist-2026-12-09-cd3610",
+   "kind": "other",
+   "monsters": [],
+   "open_ended": true,
+   "precision": "day",
+   "series": "new-epic-monster-will-be-released",
+   "source": "history:2026",
+   "start": "2026-12-09T00:00:00Z",
+   "status": "announced",
    "tags": [
     "monsters"
    ],
-   "title": "Festival of Yay Junior",
-   "url": "https://mysingingmonsters.fandom.com/wiki/Festival_of_Yay_Junior"
+   "title": "New Epic Monster will be released",
+   "url": "https://mysingingmonsters.fandom.com/wiki/History/2026"
+  },
+  {
+   "confidence": 1.0,
+   "description": "The Stick(l)er for Detail Sticker Album will end.",
+   "end": "2026-12-10T00:00:00Z",
+   "first_seen": "2026-11-28T17:34:40Z",
+   "id": "hist-2026-12-09-38642b",
+   "kind": "other",
+   "monsters": [],
+   "open_ended": true,
+   "precision": "day",
+   "series": "stick-l-er-for-detail-sticker-album-will-end",
+   "source": "history:2026",
+   "start": "2026-12-09T00:00:00Z",
+   "status": "announced",
+   "tags": [],
+   "title": "Stick(l)er for Detail Sticker Album will end",
+   "url": "https://mysingingmonsters.fandom.com/wiki/History/2026"
+  },
+  {
+   "confidence": 1.0,
+   "description": "The Winter Stickerland Sticker Album will start.",
+   "end": "2026-12-10T00:00:00Z",
+   "first_seen": "2026-11-28T17:34:40Z",
+   "id": "hist-2026-12-09-722cc0",
+   "kind": "seasonal",
+   "monsters": [],
+   "open_ended": true,
+   "precision": "day",
+   "series": "winter-stickerland-sticker-album-will-start",
+   "source": "history:2026",
+   "start": "2026-12-09T00:00:00Z",
+   "status": "announced",
+   "tags": [],
+   "title": "Winter Stickerland Sticker Album will start",
+   "url": "https://mysingingmonsters.fandom.com/wiki/History/2026"
   },
   {
    "confidence": 1.0,
@@ -35209,30 +35295,6 @@
     "promotion"
    ],
    "title": "Darkest Hour (Promotion)",
-   "url": "https://mysingingmonsters.fandom.com/wiki/Festival_of_Yay"
-  },
-  {
-   "confidence": 0.6,
-   "description": "",
-   "end": "2027-01-07T00:00:00Z",
-   "first_seen": "1970-01-01T00:00:00Z",
-   "id": "festival-of-yay-2026-12-11-pred",
-   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/d/df/YoolIdle.gif/revision/latest?cb=20240915235242",
-   "kind": "seasonal",
-   "monsters": [
-    "Yool"
-   ],
-   "parent": "",
-   "precision": "day",
-   "section": "Availability",
-   "series": "festival-of-yay",
-   "source": "prediction:9y,spread=18d",
-   "start": "2026-12-11T00:00:00Z",
-   "status": "predicted",
-   "tags": [
-    "monsters"
-   ],
-   "title": "Festival of Yay",
    "url": "https://mysingingmonsters.fandom.com/wiki/Festival_of_Yay"
   },
   {
@@ -35310,6 +35372,26 @@
    ],
    "title": "Festival of Yay (Promotion)",
    "url": "https://mysingingmonsters.fandom.com/wiki/Festival_of_Yay"
+  },
+  {
+   "confidence": 1.0,
+   "description": "A new Rare Monster will be released.",
+   "end": "2026-12-17T00:00:00Z",
+   "first_seen": "2026-11-28T17:34:40Z",
+   "id": "hist-2026-12-16-151692",
+   "kind": "other",
+   "monsters": [],
+   "open_ended": true,
+   "precision": "day",
+   "series": "new-rare-monster-will-be-released",
+   "source": "history:2026",
+   "start": "2026-12-16T00:00:00Z",
+   "status": "announced",
+   "tags": [
+    "monsters"
+   ],
+   "title": "New Rare Monster will be released",
+   "url": "https://mysingingmonsters.fandom.com/wiki/History/2026"
   },
   {
    "confidence": 1.0,
@@ -40095,7 +40177,7 @@
    "url": "https://mysingingmonsters.fandom.com/wiki/Rare_Whiz-bang"
   }
  ],
- "generated_at": "2026-11-28T07:52:17Z",
+ "generated_at": "2026-11-28T17:34:40Z",
  "roadmap": {
   "monsters": [
    {
@@ -40198,14 +40280,6 @@
    }
   ],
   "plans": [
-   {
-    "text": "The fifteenth Festival of Yay will be celebrated.",
-    "when": "2026-12"
-   },
-   {
-    "text": "The fourth Festival of Yay Junior will be celebrated.",
-    "when": "2026-12"
-   },
    {
     "text": "The Bone Island Titansoul will be released.",
     "when": ""
@@ -66333,29 +66407,11 @@
    "status": "predicted"
   },
   {
-   "confidence": 0.7,
-   "end": "2027-01-08T00:00:00Z",
-   "event": "Festival of Yay Junior",
-   "event_id": "festival-of-yay-junior-2026-12-10-pred",
-   "monster": "Yool/DoF",
-   "start": "2026-12-10T00:00:00Z",
-   "status": "predicted"
-  },
-  {
    "confidence": 1.0,
    "end": "2026-12-16T00:00:00Z",
    "event": "Darkest Hour (Promotion)",
    "event_id": "darkest-hour-promotion-2026-12-11-pred",
    "monster": "Rares",
-   "start": "2026-12-11T00:00:00Z",
-   "status": "predicted"
-  },
-  {
-   "confidence": 0.6,
-   "end": "2027-01-07T00:00:00Z",
-   "event": "Festival of Yay",
-   "event_id": "festival-of-yay-2026-12-11-pred",
-   "monster": "Yool",
    "start": "2026-12-11T00:00:00Z",
    "status": "predicted"
   },
@@ -69286,15 +69342,15 @@
   }
  ],
  "stats": {
-  "announced": 3,
+  "announced": 10,
   "availability_rows": 1615,
   "event_pages": 0,
-  "events": 1572,
+  "events": 1577,
   "monsters": 0,
   "sources": {
    "bbb": 10,
    "bluesky/mysingingmonsters.com": 45,
-   "history/2026": 1,
+   "history/2026": 8,
    "history/2027": 0,
    "posts": 75,
    "roadmap": 8,
