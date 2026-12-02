@@ -34714,6 +34714,32 @@
   {
    "confidence": 1.0,
    "description": "",
+   "end": "2026-12-01T00:00:00Z",
+   "first_seen": "2026-12-02T02:37:47Z",
+   "id": "mythical-event-promotion-2026-11-11",
+   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/b/be/Buzzinga_%28Young%29.png/revision/latest/scale-to-width-down/600?cb=20251206022030",
+   "kind": "promotion",
+   "monsters": [
+    "Buzzinga/DoF"
+   ],
+   "occasion": "'Mythical Event' Promotion",
+   "parent": "",
+   "precision": "day",
+   "section": "History",
+   "series": "mythical-event-promotion",
+   "source": "Availability/DoF:History",
+   "start": "2026-11-11T00:00:00Z",
+   "status": "confirmed",
+   "tags": [
+    "monsters",
+    "promotion"
+   ],
+   "title": "Mythical Event (Promotion)",
+   "url": "https://mysingingmonsters.fandom.com/wiki/Buzzinga/DoF"
+  },
+  {
+   "confidence": 1.0,
+   "description": "",
    "end": "2026-11-21T00:00:00Z",
    "first_seen": "2026-11-12T00:46:11Z",
    "id": "november-sale-2026-11-11",
@@ -35108,23 +35134,31 @@
    "url": "https://mysingingmonsters.fandom.com/wiki/Cyber_Week"
   },
   {
-   "announced_at": "2026-11-25T20:00:31Z",
    "confidence": 1.0,
-   "description": "Nominations are now open for the 2026 Steam Awards! My Singing Monsters has been a true Labor of Love for Big Blue Bubble over the last 14 years, and we wouldn't have been able to do it without our amazing players and community. If you love playing My Singing Monsters and have been enjoying all of the updates this year, please consider nominating us in the \"Labor of Love\" category for the 2026 Ste",
-   "end": "2026-12-01T00:00:00Z",
-   "first_seen": "2026-11-26T03:35:59Z",
-   "id": "ann-steam-1850460852-2026-11-30",
-   "kind": "other",
-   "monsters": [],
-   "open_ended": true,
+   "description": "",
+   "end": "2026-12-08T00:00:00Z",
+   "first_seen": "2026-12-02T02:37:47Z",
+   "id": "mything-links-promotion-2026-11-30",
+   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/7/7f/Yawstrich_%28Young%29.png/revision/latest/scale-to-width-down/600?cb=20241029202656",
+   "kind": "promotion",
+   "monsters": [
+    "Yawstrich/DoF",
+    "G'joob/DoF"
+   ],
+   "occasion": "'Mything Links' Promotion (Cyber Week 2026)",
+   "parent": "Cyber Week 2026",
    "precision": "day",
-   "series": "nominate-us-for-the-labor-of-love-category-in-the-2026-steam-awards",
-   "source": "steam:1850460852982770",
+   "section": "History",
+   "series": "mything-links-promotion",
+   "source": "Availability/DoF:History",
    "start": "2026-11-30T00:00:00Z",
-   "status": "announced",
-   "tags": [],
-   "title": "Nominate us for the \"Labor of Love\" category in the 2026 Steam Awards",
-   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852982770"
+   "status": "confirmed",
+   "tags": [
+    "monsters",
+    "promotion"
+   ],
+   "title": "Mything Links (Promotion)",
+   "url": "https://mysingingmonsters.fandom.com/wiki/Cyber_Week"
   },
   {
    "confidence": 0.85,
@@ -37120,32 +37154,6 @@
    "url": "https://mysingingmonsters.fandom.com/wiki/Epic_Gob"
   },
   {
-   "confidence": 0.33,
-   "description": "",
-   "end": "2027-06-08T00:00:00Z",
-   "first_seen": "1970-01-01T00:00:00Z",
-   "id": "mythical-event-promotion-2027-05-19-pred",
-   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/e/ee/G%27joob_%28Young%29.png/revision/latest/scale-to-width-down/599?cb=20251206021509",
-   "kind": "promotion",
-   "monsters": [
-    "G'joob/DoF",
-    "Yawstrich/DoF"
-   ],
-   "parent": "",
-   "precision": "day",
-   "section": "History",
-   "series": "mythical-event-promotion",
-   "source": "prediction:2y,spread=203d",
-   "start": "2027-05-19T00:00:00Z",
-   "status": "predicted",
-   "tags": [
-    "monsters",
-    "promotion"
-   ],
-   "title": "Mythical Event (Promotion)",
-   "url": "https://mysingingmonsters.fandom.com/wiki/G'joob/DoF"
-  },
-  {
    "confidence": 0.55,
    "description": "",
    "end": "2027-05-25T00:00:00Z",
@@ -37303,6 +37311,32 @@
    ],
    "title": "State of Shock (Promotion)",
    "url": "https://mysingingmonsters.fandom.com/wiki/Rare_Bona-Petite"
+  },
+  {
+   "confidence": 0.33,
+   "description": "",
+   "end": "2027-06-21T00:00:00Z",
+   "first_seen": "2026-12-02T02:37:47Z",
+   "id": "mythical-event-promotion-2027-06-01-pred",
+   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/e/ee/G%27joob_%28Young%29.png/revision/latest/scale-to-width-down/599?cb=20251206021509",
+   "kind": "promotion",
+   "monsters": [
+    "G'joob/DoF",
+    "Yawstrich/DoF"
+   ],
+   "parent": "",
+   "precision": "day",
+   "section": "History",
+   "series": "mythical-event-promotion",
+   "source": "prediction:2y,spread=301d",
+   "start": "2027-06-01T00:00:00Z",
+   "status": "predicted",
+   "tags": [
+    "monsters",
+    "promotion"
+   ],
+   "title": "Mythical Event (Promotion)",
+   "url": "https://mysingingmonsters.fandom.com/wiki/G'joob/DoF"
   },
   {
    "confidence": 0.6,
@@ -39902,6 +39936,32 @@
    "url": "https://mysingingmonsters.fandom.com/wiki/All_Core_Seasonals"
   },
   {
+   "confidence": 0.55,
+   "description": "",
+   "end": "2027-12-09T00:00:00Z",
+   "first_seen": "2026-12-02T02:37:47Z",
+   "id": "mything-links-promotion-2027-12-01-pred",
+   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/7/7f/Yawstrich_%28Young%29.png/revision/latest/scale-to-width-down/600?cb=20241029202656",
+   "kind": "promotion",
+   "monsters": [
+    "Yawstrich/DoF",
+    "G'joob/DoF"
+   ],
+   "parent": "Cyber Week 2025",
+   "precision": "day",
+   "section": "History",
+   "series": "mything-links-promotion",
+   "source": "prediction:2y,spread=1d",
+   "start": "2027-12-01T00:00:00Z",
+   "status": "predicted",
+   "tags": [
+    "monsters",
+    "promotion"
+   ],
+   "title": "Mything Links (Promotion)",
+   "url": "https://mysingingmonsters.fandom.com/wiki/Cyber_Week"
+  },
+  {
    "confidence": 0.85,
    "description": "",
    "end": "2027-12-12T00:00:00Z",
@@ -40203,7 +40263,7 @@
    "url": "https://mysingingmonsters.fandom.com/wiki/Rare_Whiz-bang"
   }
  ],
- "generated_at": "2026-12-01T05:48:33Z",
+ "generated_at": "2026-12-02T02:37:47Z",
  "roadmap": {
   "monsters": [
    {
@@ -66160,6 +66220,15 @@
   },
   {
    "confidence": 1.0,
+   "end": "2026-12-01T00:00:00Z",
+   "event": "Mythical Event (Promotion)",
+   "event_id": "mythical-event-promotion-2026-11-11",
+   "monster": "Buzzinga/DoF",
+   "start": "2026-11-11T00:00:00Z",
+   "status": "confirmed"
+  },
+  {
+   "confidence": 1.0,
    "end": "2026-11-21T00:00:00Z",
    "event": "November Sale",
    "event_id": "november-sale-2026-11-11",
@@ -66426,9 +66495,27 @@
   {
    "confidence": 1.0,
    "end": "2026-12-08T00:00:00Z",
+   "event": "Mything Links (Promotion)",
+   "event_id": "mything-links-promotion-2026-11-30",
+   "monster": "G'joob/DoF",
+   "start": "2026-11-30T00:00:00Z",
+   "status": "confirmed"
+  },
+  {
+   "confidence": 1.0,
+   "end": "2026-12-08T00:00:00Z",
    "event": "Mythed Opportunity (Promotion)",
    "event_id": "mythed-opportunity-promotion-2026-11-30",
    "monster": "Mythical Monsters",
+   "start": "2026-11-30T00:00:00Z",
+   "status": "confirmed"
+  },
+  {
+   "confidence": 1.0,
+   "end": "2026-12-08T00:00:00Z",
+   "event": "Mything Links (Promotion)",
+   "event_id": "mything-links-promotion-2026-11-30",
+   "monster": "Yawstrich/DoF",
    "start": "2026-11-30T00:00:00Z",
    "status": "confirmed"
   },
@@ -67477,24 +67564,6 @@
    "status": "predicted"
   },
   {
-   "confidence": 0.33,
-   "end": "2027-06-08T00:00:00Z",
-   "event": "Mythical Event (Promotion)",
-   "event_id": "mythical-event-promotion-2027-05-19-pred",
-   "monster": "G'joob/DoF",
-   "start": "2027-05-19T00:00:00Z",
-   "status": "predicted"
-  },
-  {
-   "confidence": 0.33,
-   "end": "2027-06-08T00:00:00Z",
-   "event": "Mythical Event (Promotion)",
-   "event_id": "mythical-event-promotion-2027-05-19-pred",
-   "monster": "Yawstrich/DoF",
-   "start": "2027-05-19T00:00:00Z",
-   "status": "predicted"
-  },
-  {
    "confidence": 0.55,
    "end": "2027-05-25T00:00:00Z",
    "event": "Super Science (Promotion)",
@@ -67636,6 +67705,24 @@
    "event_id": "state-of-shock-promotion-2027-05-30-pred",
    "monster": "Rare T-Rox",
    "start": "2027-05-30T00:00:00Z",
+   "status": "predicted"
+  },
+  {
+   "confidence": 0.33,
+   "end": "2027-06-21T00:00:00Z",
+   "event": "Mythical Event (Promotion)",
+   "event_id": "mythical-event-promotion-2027-06-01-pred",
+   "monster": "G'joob/DoF",
+   "start": "2027-06-01T00:00:00Z",
+   "status": "predicted"
+  },
+  {
+   "confidence": 0.33,
+   "end": "2027-06-21T00:00:00Z",
+   "event": "Mythical Event (Promotion)",
+   "event_id": "mythical-event-promotion-2027-06-01-pred",
+   "monster": "Yawstrich/DoF",
+   "start": "2027-06-01T00:00:00Z",
    "status": "predicted"
   },
   {
@@ -69241,6 +69328,24 @@
    "status": "predicted"
   },
   {
+   "confidence": 0.55,
+   "end": "2027-12-09T00:00:00Z",
+   "event": "Mything Links (Promotion)",
+   "event_id": "mything-links-promotion-2027-12-01-pred",
+   "monster": "G'joob/DoF",
+   "start": "2027-12-01T00:00:00Z",
+   "status": "predicted"
+  },
+  {
+   "confidence": 0.55,
+   "end": "2027-12-09T00:00:00Z",
+   "event": "Mything Links (Promotion)",
+   "event_id": "mything-links-promotion-2027-12-01-pred",
+   "monster": "Yawstrich/DoF",
+   "start": "2027-12-01T00:00:00Z",
+   "status": "predicted"
+  },
+  {
    "confidence": 0.85,
    "end": "2027-12-12T00:00:00Z",
    "event": "Putting On Airs (Promotion)",
@@ -69377,17 +69482,17 @@
   }
  ],
  "stats": {
-  "announced": 10,
-  "availability_rows": 1616,
+  "announced": 9,
+  "availability_rows": 1618,
   "event_pages": 0,
-  "events": 1578,
+  "events": 1580,
   "monsters": 0,
   "sources": {
    "bbb": 10,
-   "bluesky/mysingingmonsters.com": 45,
+   "bluesky/mysingingmonsters.com": 44,
    "history/2026": 8,
    "history/2027": 0,
-   "posts": 75,
+   "posts": 74,
    "roadmap": 8,
    "steam": 20
   }
