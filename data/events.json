@@ -34347,7 +34347,6 @@
    "end": "2026-11-03T00:00:00Z",
    "first_seen": "1970-01-01T00:00:00Z",
    "id": "spooktacle-2026-10-14",
-   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/f/f3/PunkletonIdle.gif/revision/latest?cb=20240915235206",
    "kind": "seasonal",
    "monsters": [
     "Punkleton"
@@ -34532,7 +34531,6 @@
    "end": "2026-11-03T00:00:00Z",
    "first_seen": "1970-01-01T00:00:00Z",
    "id": "gruesome-twosome-promotion-2026-10-28",
-   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/4/46/RarePunkletonIdle.gif/revision/latest?cb=20241025032127",
    "kind": "promotion",
    "monsters": [
     "Rare Punkleton",
@@ -34559,7 +34557,6 @@
    "end": "2026-11-03T00:00:00Z",
    "first_seen": "1970-01-01T00:00:00Z",
    "id": "new-epic-introduction-2026-10-28",
-   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/1/14/EpicWithurIdle.gif/revision/latest?cb=20261028223751",
    "kind": "intro",
    "monsters": [
     "Epic Withur"
@@ -34584,7 +34581,6 @@
    "end": "2026-11-03T00:00:00Z",
    "first_seen": "1970-01-01T00:00:00Z",
    "id": "everything-here-is-alive-promotion-2026-10-29",
-   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/e/e1/Plant_Island_Map_Pin.png/revision/latest?cb=20240801090448",
    "kind": "promotion",
    "monsters": [
     "Plant Island"
@@ -34610,7 +34606,6 @@
    "end": "2026-11-03T00:00:00Z",
    "first_seen": "1970-01-01T00:00:00Z",
    "id": "out-of-season-viveine-2026-10-29",
-   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/f/f0/Viveine_%28Vessel%29.png/revision/latest?cb=20230420000756",
    "kind": "outofseason",
    "monsters": [
     "Viveine",
@@ -40263,7 +40258,7 @@
    "url": "https://mysingingmonsters.fandom.com/wiki/Rare_Whiz-bang"
   }
  ],
- "generated_at": "2026-12-02T02:37:47Z",
+ "generated_at": "2026-12-03T02:22:22Z",
  "roadmap": {
   "monsters": [
    {
