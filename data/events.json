@@ -35156,23 +35156,78 @@
    "url": "https://mysingingmonsters.fandom.com/wiki/Cyber_Week"
   },
   {
-   "confidence": 0.85,
+   "confidence": 1.0,
    "description": "",
-   "end": "2026-12-12T00:00:00Z",
-   "first_seen": "1970-01-01T00:00:00Z",
-   "id": "putting-on-airs-promotion-2026-12-05-pred",
+   "end": "2026-12-08T00:00:00Z",
+   "first_seen": "2026-12-04T04:20:24Z",
+   "id": "myth-busters-promotion-2026-12-03",
+   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/3/34/Month_of_the_Mythical_Wordmark.png/revision/latest/scale-to-width-down/600?cb=20220601181444",
+   "kind": "promotion",
+   "monsters": [
+    "Mythical Monsters"
+   ],
+   "occasion": "'Myth Busters' Promotion (Cyber Week 2026)",
+   "parent": "Cyber Week 2026",
+   "precision": "day",
+   "section": "Availability",
+   "series": "myth-busters-promotion",
+   "source": "Availability/Epic:Availability",
+   "start": "2026-12-03T00:00:00Z",
+   "status": "confirmed",
+   "tags": [
+    "monsters",
+    "promotion"
+   ],
+   "title": "Myth Busters (Promotion)",
+   "url": "https://mysingingmonsters.fandom.com/wiki/Cyber_Week"
+  },
+  {
+   "confidence": 1.0,
+   "description": "",
+   "end": "2026-12-08T00:00:00Z",
+   "first_seen": "2026-12-04T04:20:24Z",
+   "id": "out-of-season-monculus-2026-12-03",
+   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/e/e9/Monculus_%28Inactive%29.png/revision/latest?cb=20230607204648",
+   "kind": "outofseason",
+   "monsters": [
+    "Monculus",
+    "Rare Monculus",
+    "Epic Monculus"
+   ],
+   "occasion": "Out-of-Season",
+   "parent": "",
+   "precision": "day",
+   "section": "Availability",
+   "series": "out-of-season-monculus",
+   "source": "Availability/Seasonal:Availability",
+   "start": "2026-12-03T00:00:00Z",
+   "status": "confirmed",
+   "tags": [
+    "monsters",
+    "outofseason"
+   ],
+   "title": "Out-of-Season: Monculus",
+   "url": "https://mysingingmonsters.fandom.com/wiki/Monculus"
+  },
+  {
+   "confidence": 1.0,
+   "description": "",
+   "end": "2026-12-11T00:00:00Z",
+   "first_seen": "2026-12-04T04:20:24Z",
+   "id": "putting-on-airs-promotion-2026-12-03",
    "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/a/ac/Gold_Island_Icon.png/revision/latest?cb=20121203190848",
    "kind": "promotion",
    "monsters": [
     "Rares"
    ],
+   "occasion": "'Putting On Airs' Promotion",
    "parent": "",
    "precision": "day",
    "section": "Availability",
    "series": "putting-on-airs-promotion",
-   "source": "prediction:4y,spread=9d",
-   "start": "2026-12-05T00:00:00Z",
-   "status": "predicted",
+   "source": "Availability/Rare:Availability",
+   "start": "2026-12-03T00:00:00Z",
+   "status": "confirmed",
    "tags": [
     "monsters",
     "promotion"
@@ -35351,32 +35406,6 @@
    ],
    "title": "Darkest Hour (Promotion)",
    "url": "https://mysingingmonsters.fandom.com/wiki/Festival_of_Yay"
-  },
-  {
-   "confidence": 0.7,
-   "description": "",
-   "end": "2026-12-17T00:00:00Z",
-   "first_seen": "1970-01-01T00:00:00Z",
-   "id": "out-of-season-monculus-2026-12-12-pred",
-   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/e/e9/Monculus_%28Inactive%29.png/revision/latest?cb=20230607204648",
-   "kind": "outofseason",
-   "monsters": [
-    "Monculus",
-    "Rare Monculus"
-   ],
-   "parent": "",
-   "precision": "day",
-   "section": "Availability",
-   "series": "out-of-season-monculus",
-   "source": "prediction:3y,spread=9d",
-   "start": "2026-12-12T00:00:00Z",
-   "status": "predicted",
-   "tags": [
-    "monsters",
-    "outofseason"
-   ],
-   "title": "Out-of-Season: Monculus",
-   "url": "https://mysingingmonsters.fandom.com/wiki/Monculus"
   },
   {
    "confidence": 0.51,
@@ -39957,11 +39986,36 @@
    "url": "https://mysingingmonsters.fandom.com/wiki/Cyber_Week"
   },
   {
-   "confidence": 0.85,
+   "confidence": 0.55,
+   "description": "",
+   "end": "2027-12-08T00:00:00Z",
+   "first_seen": "2026-12-04T04:20:24Z",
+   "id": "myth-busters-promotion-2027-12-03-pred",
+   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/3/34/Month_of_the_Mythical_Wordmark.png/revision/latest/scale-to-width-down/600?cb=20220601181444",
+   "kind": "promotion",
+   "monsters": [
+    "Mythical Monsters"
+   ],
+   "parent": "Cyber Week 2025",
+   "precision": "day",
+   "section": "Availability",
+   "series": "myth-busters-promotion",
+   "source": "prediction:2y,spread=1d",
+   "start": "2027-12-03T00:00:00Z",
+   "status": "predicted",
+   "tags": [
+    "monsters",
+    "promotion"
+   ],
+   "title": "Myth-Busters (Promotion)",
+   "url": "https://mysingingmonsters.fandom.com/wiki/Cyber_Week"
+  },
+  {
+   "confidence": 1.0,
    "description": "",
    "end": "2027-12-12T00:00:00Z",
-   "first_seen": "1970-01-01T00:00:00Z",
-   "id": "putting-on-airs-promotion-2027-12-05-pred",
+   "first_seen": "2026-12-04T04:20:24Z",
+   "id": "putting-on-airs-promotion-2027-12-04-pred",
    "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/a/ac/Gold_Island_Icon.png/revision/latest?cb=20121203190848",
    "kind": "promotion",
    "monsters": [
@@ -39971,8 +40025,8 @@
    "precision": "day",
    "section": "Availability",
    "series": "putting-on-airs-promotion",
-   "source": "prediction:4y,spread=9d",
-   "start": "2027-12-05T00:00:00Z",
+   "source": "prediction:5y,spread=9d",
+   "start": "2027-12-04T00:00:00Z",
    "status": "predicted",
    "tags": [
     "monsters",
@@ -39980,6 +40034,32 @@
    ],
    "title": "Putting On Airs (Promotion)",
    "url": "https://mysingingmonsters.fandom.com/wiki/Rares"
+  },
+  {
+   "confidence": 0.85,
+   "description": "",
+   "end": "2027-12-13T00:00:00Z",
+   "first_seen": "2026-12-04T04:20:24Z",
+   "id": "out-of-season-monculus-2027-12-08-pred",
+   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/e/e9/Monculus_%28Inactive%29.png/revision/latest?cb=20230607204648",
+   "kind": "outofseason",
+   "monsters": [
+    "Monculus",
+    "Rare Monculus"
+   ],
+   "parent": "",
+   "precision": "day",
+   "section": "Availability",
+   "series": "out-of-season-monculus",
+   "source": "prediction:4y,spread=10d",
+   "start": "2027-12-08T00:00:00Z",
+   "status": "predicted",
+   "tags": [
+    "monsters",
+    "outofseason"
+   ],
+   "title": "Out-of-Season: Monculus",
+   "url": "https://mysingingmonsters.fandom.com/wiki/Monculus"
   },
   {
    "confidence": 0.7,
@@ -40053,32 +40133,6 @@
    ],
    "title": "Festival of Yay",
    "url": "https://mysingingmonsters.fandom.com/wiki/Festival_of_Yay"
-  },
-  {
-   "confidence": 0.7,
-   "description": "",
-   "end": "2027-12-17T00:00:00Z",
-   "first_seen": "2026-11-07T00:57:12Z",
-   "id": "out-of-season-monculus-2027-12-12-pred",
-   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/e/e9/Monculus_%28Inactive%29.png/revision/latest?cb=20230607204648",
-   "kind": "outofseason",
-   "monsters": [
-    "Monculus",
-    "Rare Monculus"
-   ],
-   "parent": "",
-   "precision": "day",
-   "section": "Availability",
-   "series": "out-of-season-monculus",
-   "source": "prediction:3y,spread=9d",
-   "start": "2027-12-12T00:00:00Z",
-   "status": "predicted",
-   "tags": [
-    "monsters",
-    "outofseason"
-   ],
-   "title": "Out-of-Season: Monculus",
-   "url": "https://mysingingmonsters.fandom.com/wiki/Monculus"
   },
   {
    "confidence": 0.51,
@@ -40258,7 +40312,7 @@
    "url": "https://mysingingmonsters.fandom.com/wiki/Rare_Whiz-bang"
   }
  ],
- "generated_at": "2026-12-03T02:22:22Z",
+ "generated_at": "2026-12-04T04:20:24Z",
  "roadmap": {
   "monsters": [
    {
@@ -66515,13 +66569,49 @@
    "status": "confirmed"
   },
   {
-   "confidence": 0.85,
-   "end": "2026-12-12T00:00:00Z",
+   "confidence": 1.0,
+   "end": "2026-12-08T00:00:00Z",
+   "event": "Out-of-Season: Monculus",
+   "event_id": "out-of-season-monculus-2026-12-03",
+   "monster": "Epic Monculus",
+   "start": "2026-12-03T00:00:00Z",
+   "status": "confirmed"
+  },
+  {
+   "confidence": 1.0,
+   "end": "2026-12-08T00:00:00Z",
+   "event": "Out-of-Season: Monculus",
+   "event_id": "out-of-season-monculus-2026-12-03",
+   "monster": "Monculus",
+   "start": "2026-12-03T00:00:00Z",
+   "status": "confirmed"
+  },
+  {
+   "confidence": 1.0,
+   "end": "2026-12-08T00:00:00Z",
+   "event": "Myth Busters (Promotion)",
+   "event_id": "myth-busters-promotion-2026-12-03",
+   "monster": "Mythical Monsters",
+   "start": "2026-12-03T00:00:00Z",
+   "status": "confirmed"
+  },
+  {
+   "confidence": 1.0,
+   "end": "2026-12-08T00:00:00Z",
+   "event": "Out-of-Season: Monculus",
+   "event_id": "out-of-season-monculus-2026-12-03",
+   "monster": "Rare Monculus",
+   "start": "2026-12-03T00:00:00Z",
+   "status": "confirmed"
+  },
+  {
+   "confidence": 1.0,
+   "end": "2026-12-11T00:00:00Z",
    "event": "Putting On Airs (Promotion)",
-   "event_id": "putting-on-airs-promotion-2026-12-05-pred",
+   "event_id": "putting-on-airs-promotion-2026-12-03",
    "monster": "Rares",
-   "start": "2026-12-05T00:00:00Z",
-   "status": "predicted"
+   "start": "2026-12-03T00:00:00Z",
+   "status": "confirmed"
   },
   {
    "confidence": 1.0,
@@ -66530,24 +66620,6 @@
    "event_id": "darkest-hour-promotion-2026-12-11-pred",
    "monster": "Rares",
    "start": "2026-12-11T00:00:00Z",
-   "status": "predicted"
-  },
-  {
-   "confidence": 0.7,
-   "end": "2026-12-17T00:00:00Z",
-   "event": "Out-of-Season: Monculus",
-   "event_id": "out-of-season-monculus-2026-12-12-pred",
-   "monster": "Monculus",
-   "start": "2026-12-12T00:00:00Z",
-   "status": "predicted"
-  },
-  {
-   "confidence": 0.7,
-   "end": "2026-12-17T00:00:00Z",
-   "event": "Out-of-Season: Monculus",
-   "event_id": "out-of-season-monculus-2026-12-12-pred",
-   "monster": "Rare Monculus",
-   "start": "2026-12-12T00:00:00Z",
    "status": "predicted"
   },
   {
@@ -69341,12 +69413,39 @@
    "status": "predicted"
   },
   {
-   "confidence": 0.85,
+   "confidence": 0.55,
+   "end": "2027-12-08T00:00:00Z",
+   "event": "Myth-Busters (Promotion)",
+   "event_id": "myth-busters-promotion-2027-12-03-pred",
+   "monster": "Mythical Monsters",
+   "start": "2027-12-03T00:00:00Z",
+   "status": "predicted"
+  },
+  {
+   "confidence": 1.0,
    "end": "2027-12-12T00:00:00Z",
    "event": "Putting On Airs (Promotion)",
-   "event_id": "putting-on-airs-promotion-2027-12-05-pred",
+   "event_id": "putting-on-airs-promotion-2027-12-04-pred",
    "monster": "Rares",
-   "start": "2027-12-05T00:00:00Z",
+   "start": "2027-12-04T00:00:00Z",
+   "status": "predicted"
+  },
+  {
+   "confidence": 0.85,
+   "end": "2027-12-13T00:00:00Z",
+   "event": "Out-of-Season: Monculus",
+   "event_id": "out-of-season-monculus-2027-12-08-pred",
+   "monster": "Monculus",
+   "start": "2027-12-08T00:00:00Z",
+   "status": "predicted"
+  },
+  {
+   "confidence": 0.85,
+   "end": "2027-12-13T00:00:00Z",
+   "event": "Out-of-Season: Monculus",
+   "event_id": "out-of-season-monculus-2027-12-08-pred",
+   "monster": "Rare Monculus",
+   "start": "2027-12-08T00:00:00Z",
    "status": "predicted"
   },
   {
@@ -69374,24 +69473,6 @@
    "event_id": "festival-of-yay-2027-12-11-pred",
    "monster": "Yool",
    "start": "2027-12-11T00:00:00Z",
-   "status": "predicted"
-  },
-  {
-   "confidence": 0.7,
-   "end": "2027-12-17T00:00:00Z",
-   "event": "Out-of-Season: Monculus",
-   "event_id": "out-of-season-monculus-2027-12-12-pred",
-   "monster": "Monculus",
-   "start": "2027-12-12T00:00:00Z",
-   "status": "predicted"
-  },
-  {
-   "confidence": 0.7,
-   "end": "2027-12-17T00:00:00Z",
-   "event": "Out-of-Season: Monculus",
-   "event_id": "out-of-season-monculus-2027-12-12-pred",
-   "monster": "Rare Monculus",
-   "start": "2027-12-12T00:00:00Z",
    "status": "predicted"
   },
   {
@@ -69478,9 +69559,9 @@
  ],
  "stats": {
   "announced": 9,
-  "availability_rows": 1618,
+  "availability_rows": 1621,
   "event_pages": 0,
-  "events": 1580,
+  "events": 1582,
   "monsters": 0,
   "sources": {
    "bbb": 10,
