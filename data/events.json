@@ -35307,6 +35307,28 @@
    "url": "https://bsky.app/profile/mysingingmonsters.com/post/3n2reus3hwb2z"
   },
   {
+   "announced_at": "2026-12-07T17:01:19Z",
+   "confidence": 1.0,
+   "description": "Join the Monster-Handlers for the LAST MSM Live of the year on Wednesday, December 9th at 5PM (ET) LIVE🔴 Say hi to the Monster-Handlers and chat about this week's exciting update🤩",
+   "end": "2026-12-10T00:00:00Z",
+   "first_seen": "2026-12-07T22:54:43Z",
+   "id": "ann-bluesky-3n43sqfwxo-2026-12-09",
+   "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:mtzaai2t4hgjptsmv5m7l5xr/bafkreibauok5vuzy42p6q3rk5wyb4vjsxkboiexxya7qogqd67h7xucjb4",
+   "kind": "update",
+   "monsters": [],
+   "open_ended": true,
+   "precision": "day",
+   "series": "join-the-monster-handlers-for-the-last-msm-live-of-the-year-on-wednesday",
+   "source": "bluesky:3n43sqfwxo62e",
+   "start": "2026-12-09T00:00:00Z",
+   "status": "announced",
+   "tags": [
+    "update"
+   ],
+   "title": "Join the Monster-Handlers for the LAST MSM Live of the year on Wednesday,…",
+   "url": "https://bsky.app/profile/mysingingmonsters.com/post/3n43sqfwxo62e"
+  },
+  {
    "confidence": 1.0,
    "description": "New Creator Month Decorations, profile cards, avatars, frames, and phrases will be released.",
    "end": "2026-12-10T00:00:00Z",
@@ -40310,7 +40332,7 @@
    "url": "https://mysingingmonsters.fandom.com/wiki/Rare_Whiz-bang"
   }
  ],
- "generated_at": "2026-12-06T00:08:09Z",
+ "generated_at": "2026-12-07T22:54:43Z",
  "roadmap": {
   "monsters": [
    {
@@ -69556,10 +69578,10 @@
   }
  ],
  "stats": {
-  "announced": 9,
+  "announced": 10,
   "availability_rows": 1621,
   "event_pages": 0,
-  "events": 1582,
+  "events": 1583,
   "monsters": 0,
   "sources": {
    "bbb": 10,
