@@ -32780,8 +32780,8 @@
     "Rare Candelavra",
     "Epic Candelavra"
    ],
-   "occasion": "'Vibe Check' Promotion",
-   "parent": "",
+   "occasion": "'Vibe Check' Promotion ([[LVX LVMENZ])",
+   "parent": "[[LVX LVMENZ]",
    "precision": "day",
    "section": "Fire Expansion Monsters",
    "series": "vibe-check-promotion",
@@ -32793,7 +32793,7 @@
     "promotion"
    ],
    "title": "Vibe Check (Promotion)",
-   "url": "https://mysingingmonsters.fandom.com/wiki/Rare_Candelavra"
+   "url": "https://mysingingmonsters.fandom.com/wiki/LVX_LVMENZ"
   },
   {
    "confidence": 1.0,
@@ -33577,6 +33577,32 @@
     "promotion"
    ],
    "title": "Time of the Season (Promotion)",
+   "url": "https://mysingingmonsters.fandom.com/wiki/Anniversary_Month"
+  },
+  {
+   "confidence": 1.0,
+   "description": "",
+   "end": "2026-10-08T00:00:00Z",
+   "first_seen": "2026-12-10T18:17:00Z",
+   "id": "amber-reprise-promotion-2026-09-02",
+   "kind": "promotion",
+   "monsters": [
+    "All Amber Island Monsters"
+   ],
+   "occasion": "'Amber Reprise' Promotion (Anniversary Month 2026)",
+   "parent": "Anniversary Month 2026",
+   "precision": "day",
+   "section": "Vessels",
+   "series": "amber-reprise-promotion",
+   "source": "Availability:Vessels",
+   "start": "2026-09-02T00:00:00Z",
+   "status": "confirmed",
+   "tags": [
+    "monsters",
+    "promotion",
+    "amber"
+   ],
+   "title": "Amber Reprise (Promotion)",
    "url": "https://mysingingmonsters.fandom.com/wiki/Anniversary_Month"
   },
   {
@@ -34757,6 +34783,36 @@
   {
    "confidence": 1.0,
    "description": "",
+   "end": "2026-12-10T00:00:00Z",
+   "first_seen": "2026-12-10T18:17:00Z",
+   "id": "quintessence-amber-rerun-2026-11-11",
+   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/7/7c/Sooza_%28Vessel%29.png/revision/latest?cb=20230617001935",
+   "kind": "amber",
+   "monsters": [
+    "Sooza",
+    "Glowl",
+    "Floogull",
+    "Tring",
+    "Candelavra"
+   ],
+   "occasion": "Quintessence Amber Rerun",
+   "parent": "",
+   "precision": "day",
+   "section": "Vessels",
+   "series": "quintessence-amber-rerun",
+   "source": "Availability:Vessels",
+   "start": "2026-11-11T00:00:00Z",
+   "status": "confirmed",
+   "tags": [
+    "monsters",
+    "amber"
+   ],
+   "title": "Quintessence Amber Rerun",
+   "url": "https://mysingingmonsters.fandom.com/wiki/Sooza"
+  },
+  {
+   "confidence": 1.0,
+   "description": "",
    "end": "2026-11-17T00:00:00Z",
    "first_seen": "2026-11-12T19:56:59Z",
    "id": "dream-come-true-promotion-2026-11-12",
@@ -35232,6 +35288,58 @@
    "url": "https://mysingingmonsters.fandom.com/wiki/Rares"
   },
   {
+   "confidence": 1.0,
+   "description": "",
+   "end": "2027-01-05T00:00:00Z",
+   "first_seen": "2026-12-10T18:17:00Z",
+   "id": "amber-reprise-promotion-2026-12-09",
+   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/e/ef/Festival_of_Yay_Element.png/revision/latest?cb=20221101151829",
+   "kind": "promotion",
+   "monsters": [
+    "All Amber Island Monsters"
+   ],
+   "occasion": "'Amber Reprise' Promotion (Festival of Yay 2026)",
+   "parent": "Festival of Yay 2026",
+   "precision": "day",
+   "section": "Vessels",
+   "series": "amber-reprise-promotion",
+   "source": "Availability:Vessels",
+   "start": "2026-12-09T00:00:00Z",
+   "status": "confirmed",
+   "tags": [
+    "monsters",
+    "promotion",
+    "amber"
+   ],
+   "title": "Amber Reprise (Promotion)",
+   "url": "https://mysingingmonsters.fandom.com/wiki/Festival_of_Yay"
+  },
+  {
+   "confidence": 1.0,
+   "description": "",
+   "end": "2027-01-05T00:00:00Z",
+   "first_seen": "2026-12-10T18:17:00Z",
+   "id": "festival-of-yay-2026-12-09",
+   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/d/df/YoolIdle.gif/revision/latest?cb=20240915235242",
+   "kind": "seasonal",
+   "monsters": [
+    "Yool"
+   ],
+   "occasion": "Festival of Yay 2026",
+   "parent": "",
+   "precision": "day",
+   "section": "Availability",
+   "series": "festival-of-yay",
+   "source": "Availability/Seasonal:Availability",
+   "start": "2026-12-09T00:00:00Z",
+   "status": "confirmed",
+   "tags": [
+    "monsters"
+   ],
+   "title": "Festival of Yay",
+   "url": "https://mysingingmonsters.fandom.com/wiki/Festival_of_Yay"
+  },
+  {
    "announced_at": "2026-11-20T20:01:25Z",
    "confidence": 1.0,
    "description": "It's REAL! The anticipated new Clubbox Act, \"Albuquirky!\" is heading to stage December 9th 🤩 Keep a close eye on our socials in the coming weeks for more teasers and clues on this upcoming Act 👀@alfredyankovic #mysingingmonsters #weirdal #weirdalyankovic #alyankovic #gaming",
@@ -35273,6 +35381,58 @@
    "url": "https://bsky.app/profile/mysingingmonsters.com/post/3n43sqfwxo62e"
   },
   {
+   "confidence": 1.0,
+   "description": "",
+   "end": "2026-12-15T00:00:00Z",
+   "first_seen": "2026-12-10T18:17:00Z",
+   "id": "making-merry-promotion-2026-12-09",
+   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/1/1b/RareYoolIdle.gif/revision/latest?cb=20241118161424",
+   "kind": "promotion",
+   "monsters": [
+    "Rare Yool",
+    "Epic Yool"
+   ],
+   "occasion": "'Making Merry' Promotion (Festival of Yay 2026)",
+   "parent": "Festival of Yay 2026",
+   "precision": "day",
+   "section": "Availability",
+   "series": "making-merry-promotion",
+   "source": "Availability/Seasonal:Availability",
+   "start": "2026-12-09T00:00:00Z",
+   "status": "confirmed",
+   "tags": [
+    "monsters",
+    "promotion"
+   ],
+   "title": "Making Merry (Promotion)",
+   "url": "https://mysingingmonsters.fandom.com/wiki/Festival_of_Yay"
+  },
+  {
+   "confidence": 1.0,
+   "description": "",
+   "end": "2026-12-15T00:00:00Z",
+   "first_seen": "2026-12-10T18:17:00Z",
+   "id": "new-epic-introduction-2026-12-09",
+   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/7/7a/EpicWimmziesIdle.gif/revision/latest?cb=20261210062101",
+   "kind": "intro",
+   "monsters": [
+    "Epic Wimmzies"
+   ],
+   "occasion": "New Epic Introduction",
+   "parent": "",
+   "precision": "day",
+   "section": "Availability",
+   "series": "new-epic-introduction",
+   "source": "Availability/Epic:Availability",
+   "start": "2026-12-09T00:00:00Z",
+   "status": "confirmed",
+   "tags": [
+    "monsters"
+   ],
+   "title": "New Epic Introduction",
+   "url": "https://mysingingmonsters.fandom.com/wiki/Epic_Wimmzies"
+  },
+  {
    "confidence": 0.7,
    "description": "",
    "end": "2027-01-08T00:00:00Z",
@@ -35295,6 +35455,90 @@
    ],
    "title": "Festival of Yay Junior",
    "url": "https://mysingingmonsters.fandom.com/wiki/Festival_of_Yay_Junior"
+  },
+  {
+   "confidence": 1.0,
+   "description": "",
+   "end": "2026-12-15T00:00:00Z",
+   "first_seen": "2026-12-10T18:17:00Z",
+   "id": "holiday-looks-promotion-2026-12-10",
+   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/0/03/EpicPotbellyIdle.gif/revision/latest?cb=20241123054323",
+   "kind": "promotion",
+   "monsters": [
+    "Epic Potbelly",
+    "Epic Furcorn",
+    "Epic Maw",
+    "Epic Spunge",
+    "Epic Bowgart"
+   ],
+   "occasion": "'Holiday Looks' Promotion (Festival of Yay 2026)",
+   "parent": "Festival of Yay 2026",
+   "precision": "day",
+   "section": "Availability",
+   "series": "holiday-looks-promotion",
+   "source": "Availability/Epic:Availability",
+   "start": "2026-12-10T00:00:00Z",
+   "status": "confirmed",
+   "tags": [
+    "monsters",
+    "promotion"
+   ],
+   "title": "Holiday Looks (Promotion)",
+   "url": "https://mysingingmonsters.fandom.com/wiki/Festival_of_Yay"
+  },
+  {
+   "confidence": 1.0,
+   "description": "Rare Teeter-Tauter became possible to tune up on Ethereal Workshop, but was not yet made available.",
+   "end": "2026-12-11T00:00:00Z",
+   "first_seen": "2026-12-10T18:17:00Z",
+   "id": "hist-2026-12-10-a19d1e",
+   "kind": "other",
+   "monsters": [],
+   "open_ended": true,
+   "precision": "day",
+   "series": "rare-teeter-tauter-became-possible-to-tune-up-on-ethereal-wo",
+   "source": "history:2026",
+   "start": "2026-12-10T00:00:00Z",
+   "status": "announced",
+   "tags": [
+    "ethereal"
+   ],
+   "title": "Rare Teeter-Tauter became possible to tune up on Ethereal Workshop, but was not yet made a",
+   "url": "https://mysingingmonsters.fandom.com/wiki/History/2026"
+  },
+  {
+   "confidence": 1.0,
+   "description": "",
+   "end": "2026-12-15T00:00:00Z",
+   "first_seen": "2026-12-10T18:17:00Z",
+   "id": "vibe-check-promotion-2026-12-10",
+   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/3/3b/EpicDrumplerIdle.gif/revision/latest?cb=20240927030153",
+   "kind": "promotion",
+   "monsters": [
+    "Epic Drumpler",
+    "Epic Scups",
+    "Epic Pummel",
+    "Epic Clamble",
+    "Epic T-Rox",
+    "Epic Shellbeat",
+    "Epic Repatillo",
+    "Epic Rootitoot",
+    "Epic Ziggurab"
+   ],
+   "occasion": "'Vibe Check' Promotion (Albuquirky!)",
+   "parent": "Albuquirky!",
+   "precision": "day",
+   "section": "Availability",
+   "series": "vibe-check-promotion",
+   "source": "Availability/Epic:Availability",
+   "start": "2026-12-10T00:00:00Z",
+   "status": "confirmed",
+   "tags": [
+    "monsters",
+    "promotion"
+   ],
+   "title": "Vibe Check (Promotion)",
+   "url": "https://mysingingmonsters.fandom.com/wiki/Albuquirky!"
   },
   {
    "confidence": 1.0,
@@ -35322,28 +35566,24 @@
    "url": "https://mysingingmonsters.fandom.com/wiki/Festival_of_Yay"
   },
   {
-   "confidence": 0.6,
-   "description": "",
-   "end": "2027-01-07T00:00:00Z",
-   "first_seen": "2026-12-10T03:06:09Z",
-   "id": "festival-of-yay-2026-12-11-pred",
-   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/d/df/YoolIdle.gif/revision/latest?cb=20240915235242",
-   "kind": "seasonal",
-   "monsters": [
-    "Yool"
-   ],
-   "parent": "",
+   "announced_at": "2026-12-10T17:01:04Z",
+   "confidence": 1.0,
+   "description": "Head over to store.mysingingmonsters.com and use the code ALBUQUIRKYMERCH to dress up your Mammott in it's own Albuquirky! merch for FREE🥳 Grab it while you can, this code is only available until December 11th at 5PM (ET) ⌛",
+   "end": "2026-12-12T00:00:00Z",
+   "first_seen": "2026-12-10T18:17:00Z",
+   "id": "ann-bluesky-3n4de4pham-2026-12-11",
+   "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:mtzaai2t4hgjptsmv5m7l5xr/bafkreibdzezkhgywkuqqfki56uxn3tghxpaec5lkynuv5bzyfhpks6h55y",
+   "kind": "other",
+   "monsters": [],
+   "open_ended": true,
    "precision": "day",
-   "section": "Availability",
-   "series": "festival-of-yay",
-   "source": "prediction:9y,spread=18d",
+   "series": "head-over-to-store-mysingingmonsters-com-and-use-the-code-albuquirkymerch-to",
+   "source": "bluesky:3n4de4phamh2h",
    "start": "2026-12-11T00:00:00Z",
-   "status": "predicted",
-   "tags": [
-    "monsters"
-   ],
-   "title": "Festival of Yay",
-   "url": "https://mysingingmonsters.fandom.com/wiki/Festival_of_Yay"
+   "status": "announced",
+   "tags": [],
+   "title": "Head over to store.mysingingmonsters.com and use the code ALBUQUIRKYMERCH to…",
+   "url": "https://bsky.app/profile/mysingingmonsters.com/post/3n4de4phamh2h"
   },
   {
    "confidence": 0.51,
@@ -35371,6 +35611,24 @@
    "url": "https://mysingingmonsters.fandom.com/wiki/Rare_Yool"
   },
   {
+   "confidence": 1.0,
+   "description": "Cold Time Capsules will be made available to be crafted in the Encapsulator.",
+   "end": "2026-12-15T00:00:00Z",
+   "first_seen": "2026-12-10T18:17:00Z",
+   "id": "hist-2026-12-14-8ae10f",
+   "kind": "other",
+   "monsters": [],
+   "open_ended": true,
+   "precision": "day",
+   "series": "cold-time-capsules-will-be-made-available-to-be-crafted-in-t",
+   "source": "history:2026",
+   "start": "2026-12-14T00:00:00Z",
+   "status": "announced",
+   "tags": [],
+   "title": "Cold Time Capsules will be made available to be crafted in the Encapsulator",
+   "url": "https://mysingingmonsters.fandom.com/wiki/History/2026"
+  },
+  {
    "confidence": 0.55,
    "description": "",
    "end": "2027-01-05T00:00:00Z",
@@ -35394,6 +35652,31 @@
    ],
    "title": "Festival of Yay (Promotion)",
    "url": "https://mysingingmonsters.fandom.com/wiki/Festival_of_Yay"
+  },
+  {
+   "confidence": 1.0,
+   "description": "",
+   "end": "2026-12-22T00:00:00Z",
+   "first_seen": "2026-12-10T18:17:00Z",
+   "id": "new-rare-introduction-2026-12-16",
+   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/d/d5/RareTeeter-TauterIdle.gif/revision/latest?cb=20261210062131",
+   "kind": "intro",
+   "monsters": [
+    "Rare Teeter-Tauter"
+   ],
+   "occasion": "New Rare Introduction",
+   "parent": "",
+   "precision": "day",
+   "section": "Availability",
+   "series": "new-rare-introduction",
+   "source": "Availability/Rare:Availability",
+   "start": "2026-12-16T00:00:00Z",
+   "status": "confirmed",
+   "tags": [
+    "monsters"
+   ],
+   "title": "New Rare Introduction",
+   "url": "https://mysingingmonsters.fandom.com/wiki/Rare_Teeter-Tauter"
   },
   {
    "confidence": 1.0,
@@ -35437,32 +35720,6 @@
    ],
    "title": "The More the Merrier (Promotion)",
    "url": "https://mysingingmonsters.fandom.com/wiki/Seasonal_Monsters"
-  },
-  {
-   "confidence": 0.7,
-   "description": "",
-   "end": "2027-01-05T00:00:00Z",
-   "first_seen": "1970-01-01T00:00:00Z",
-   "id": "making-merry-promotion-2026-12-21-pred",
-   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/1/1b/RareYoolIdle.gif/revision/latest?cb=20241118161424",
-   "kind": "promotion",
-   "monsters": [
-    "Rare Yool",
-    "Epic Yool"
-   ],
-   "parent": "",
-   "precision": "day",
-   "section": "Availability",
-   "series": "making-merry-promotion",
-   "source": "prediction:3y,spread=2d",
-   "start": "2026-12-21T00:00:00Z",
-   "status": "predicted",
-   "tags": [
-    "monsters",
-    "promotion"
-   ],
-   "title": "Making Merry (Promotion)",
-   "url": "https://mysingingmonsters.fandom.com/wiki/Rare_Yool"
   },
   {
    "confidence": 0.55,
@@ -36067,6 +36324,24 @@
    ],
    "title": "Harmonic Scales (Promotion)",
    "url": "https://mysingingmonsters.fandom.com/wiki/Rare_Dragong"
+  },
+  {
+   "confidence": 1.0,
+   "description": "The Winter Stickerland Sticker Album will end.",
+   "end": "2027-02-25T00:00:00Z",
+   "first_seen": "2026-12-10T18:17:00Z",
+   "id": "hist-2027-02-24-1f44bc",
+   "kind": "seasonal",
+   "monsters": [],
+   "open_ended": true,
+   "precision": "day",
+   "series": "winter-stickerland-sticker-album-will-end",
+   "source": "history:2027",
+   "start": "2027-02-24T00:00:00Z",
+   "status": "announced",
+   "tags": [],
+   "title": "Winter Stickerland Sticker Album will end",
+   "url": "https://mysingingmonsters.fandom.com/wiki/History/2027"
   },
   {
    "confidence": 0.7,
@@ -37092,26 +37367,26 @@
   {
    "confidence": 0.33,
    "description": "",
-   "end": "2027-05-25T00:00:00Z",
-   "first_seen": "2026-11-19T20:40:32Z",
-   "id": "new-epic-introduction-2027-05-17-pred",
-   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/6/67/Epic_Gob_%28Playing%29.png/revision/latest?cb=20261118204648",
+   "end": "2027-05-28T00:00:00Z",
+   "first_seen": "2026-12-10T18:17:00Z",
+   "id": "new-epic-introduction-2027-05-20-pred",
+   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/7/7a/EpicWimmziesIdle.gif/revision/latest?cb=20261210062101",
    "kind": "intro",
    "monsters": [
-    "Epic Gob"
+    "Epic Wimmzies"
    ],
    "parent": "",
    "precision": "day",
    "section": "Availability",
    "series": "new-epic-introduction",
-   "source": "prediction:2y,spread=321d",
-   "start": "2027-05-17T00:00:00Z",
+   "source": "prediction:2y,spread=335d",
+   "start": "2027-05-20T00:00:00Z",
    "status": "predicted",
    "tags": [
     "monsters"
    ],
    "title": "New Epic Introduction",
-   "url": "https://mysingingmonsters.fandom.com/wiki/Epic_Gob"
+   "url": "https://mysingingmonsters.fandom.com/wiki/Epic_Wimmzies"
   },
   {
    "confidence": 0.55,
@@ -37455,9 +37730,9 @@
   {
    "confidence": 0.51,
    "description": "",
-   "end": "2027-07-10T00:00:00Z",
-   "first_seen": "1970-01-01T00:00:00Z",
-   "id": "quintessence-amber-rerun-2027-06-11-pred",
+   "end": "2027-07-11T00:00:00Z",
+   "first_seen": "2026-12-10T18:17:00Z",
+   "id": "quintessence-amber-rerun-2027-06-12-pred",
    "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/2/2b/Whaddle_%28Vessel%29.png/revision/latest?cb=20230624032449",
    "kind": "amber",
    "monsters": [
@@ -37472,7 +37747,7 @@
    "section": "Vessels",
    "series": "quintessence-amber-rerun",
    "source": "prediction:4y,spread=311d",
-   "start": "2027-06-11T00:00:00Z",
+   "start": "2027-06-12T00:00:00Z",
    "status": "predicted",
    "tags": [
     "monsters",
@@ -38030,30 +38305,6 @@
    "url": "https://mysingingmonsters.fandom.com/wiki/SummerSong_Junior"
   },
   {
-   "confidence": 0.6,
-   "description": "",
-   "end": "2027-07-22T00:00:00Z",
-   "first_seen": "1970-01-01T00:00:00Z",
-   "id": "new-rare-introduction-2027-07-16-pred",
-   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/3/3d/RareCongleIdle.gif/revision/latest?cb=20241004024305",
-   "kind": "intro",
-   "monsters": [
-    "Rare Congle"
-   ],
-   "parent": "",
-   "precision": "day",
-   "section": "Availability",
-   "series": "new-rare-introduction",
-   "source": "prediction:7y,spread=345d",
-   "start": "2027-07-16T00:00:00Z",
-   "status": "predicted",
-   "tags": [
-    "monsters"
-   ],
-   "title": "New Rare Introduction",
-   "url": "https://mysingingmonsters.fandom.com/wiki/Rare_Congle"
-  },
-  {
    "confidence": 0.42,
    "description": "",
    "end": "2027-07-25T00:00:00Z",
@@ -38185,6 +38436,30 @@
    ],
    "title": "to Go! (Promotion)",
    "url": "https://mysingingmonsters.fandom.com/wiki/Rare_Hoola"
+  },
+  {
+   "confidence": 0.6,
+   "description": "",
+   "end": "2027-07-29T00:00:00Z",
+   "first_seen": "2026-12-10T18:17:00Z",
+   "id": "new-rare-introduction-2027-07-23-pred",
+   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/3/3d/RareCongleIdle.gif/revision/latest?cb=20241004024305",
+   "kind": "intro",
+   "monsters": [
+    "Rare Congle"
+   ],
+   "parent": "",
+   "precision": "day",
+   "section": "Availability",
+   "series": "new-rare-introduction",
+   "source": "prediction:7y,spread=345d",
+   "start": "2027-07-23T00:00:00Z",
+   "status": "predicted",
+   "tags": [
+    "monsters"
+   ],
+   "title": "New Rare Introduction",
+   "url": "https://mysingingmonsters.fandom.com/wiki/Rare_Congle"
   },
   {
    "confidence": 0.85,
@@ -39998,6 +40273,30 @@
    "url": "https://mysingingmonsters.fandom.com/wiki/Monculus"
   },
   {
+   "confidence": 0.6,
+   "description": "",
+   "end": "2028-01-06T00:00:00Z",
+   "first_seen": "2026-12-10T18:17:00Z",
+   "id": "festival-of-yay-2027-12-10-pred",
+   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/d/df/YoolIdle.gif/revision/latest?cb=20240915235242",
+   "kind": "seasonal",
+   "monsters": [
+    "Yool"
+   ],
+   "parent": "",
+   "precision": "day",
+   "section": "Availability",
+   "series": "festival-of-yay",
+   "source": "prediction:10y,spread=18d",
+   "start": "2027-12-10T00:00:00Z",
+   "status": "predicted",
+   "tags": [
+    "monsters"
+   ],
+   "title": "Festival of Yay",
+   "url": "https://mysingingmonsters.fandom.com/wiki/Festival_of_Yay"
+  },
+  {
    "confidence": 0.7,
    "description": "",
    "end": "2028-01-08T00:00:00Z",
@@ -40047,27 +40346,31 @@
    "url": "https://mysingingmonsters.fandom.com/wiki/Festival_of_Yay"
   },
   {
-   "confidence": 0.6,
+   "confidence": 0.55,
    "description": "",
-   "end": "2028-01-07T00:00:00Z",
-   "first_seen": "2026-11-06T01:34:39Z",
-   "id": "festival-of-yay-2027-12-11-pred",
-   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/d/df/YoolIdle.gif/revision/latest?cb=20240915235242",
-   "kind": "seasonal",
+   "end": "2027-12-16T00:00:00Z",
+   "first_seen": "2026-12-10T18:17:00Z",
+   "id": "holiday-looks-promotion-2027-12-11-pred",
+   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/0/03/EpicPotbellyIdle.gif/revision/latest?cb=20241123054323",
+   "kind": "promotion",
    "monsters": [
-    "Yool"
+    "Epic Potbelly",
+    "Epic Furcorn",
+    "Epic Spunge",
+    "Epic Bowgart"
    ],
-   "parent": "",
+   "parent": "Festival of Yay 2025",
    "precision": "day",
    "section": "Availability",
-   "series": "festival-of-yay",
-   "source": "prediction:9y,spread=18d",
+   "series": "holiday-looks-promotion",
+   "source": "prediction:2y,spread=1d",
    "start": "2027-12-11T00:00:00Z",
    "status": "predicted",
    "tags": [
-    "monsters"
+    "monsters",
+    "promotion"
    ],
-   "title": "Festival of Yay",
+   "title": "Holiday Looks (Promotion)",
    "url": "https://mysingingmonsters.fandom.com/wiki/Festival_of_Yay"
   },
   {
@@ -40146,9 +40449,9 @@
    "url": "https://mysingingmonsters.fandom.com/wiki/Seasonal_Monsters"
   },
   {
-   "confidence": 0.7,
+   "confidence": 0.85,
    "description": "",
-   "end": "2028-01-05T00:00:00Z",
+   "end": "2028-01-02T00:00:00Z",
    "first_seen": "2026-11-16T06:33:23Z",
    "id": "making-merry-promotion-2027-12-21-pred",
    "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/1/1b/RareYoolIdle.gif/revision/latest?cb=20241118161424",
@@ -40161,7 +40464,7 @@
    "precision": "day",
    "section": "Availability",
    "series": "making-merry-promotion",
-   "source": "prediction:3y,spread=2d",
+   "source": "prediction:4y,spread=13d",
    "start": "2027-12-21T00:00:00Z",
    "status": "predicted",
    "tags": [
@@ -40248,7 +40551,7 @@
    "url": "https://mysingingmonsters.fandom.com/wiki/Rare_Whiz-bang"
   }
  ],
- "generated_at": "2026-12-10T03:06:09Z",
+ "generated_at": "2026-12-10T18:17:00Z",
  "roadmap": {
   "monsters": [
    {
@@ -65029,6 +65332,15 @@
   },
   {
    "confidence": 1.0,
+   "end": "2026-10-08T00:00:00Z",
+   "event": "Amber Reprise (Promotion)",
+   "event_id": "amber-reprise-promotion-2026-09-02",
+   "monster": "All Amber Island Monsters",
+   "start": "2026-09-02T00:00:00Z",
+   "status": "confirmed"
+  },
+  {
+   "confidence": 1.0,
    "end": "2026-09-10T00:00:00Z",
    "event": "Island Spotlight (Promotion)",
    "event_id": "island-spotlight-promotion-2026-09-02",
@@ -66212,10 +66524,55 @@
   },
   {
    "confidence": 1.0,
+   "end": "2026-12-10T00:00:00Z",
+   "event": "Quintessence Amber Rerun",
+   "event_id": "quintessence-amber-rerun-2026-11-11",
+   "monster": "Candelavra",
+   "start": "2026-11-11T00:00:00Z",
+   "status": "confirmed"
+  },
+  {
+   "confidence": 1.0,
    "end": "2026-11-21T00:00:00Z",
    "event": "November Sale",
    "event_id": "november-sale-2026-11-11",
    "monster": "Epic Candelavra",
+   "start": "2026-11-11T00:00:00Z",
+   "status": "confirmed"
+  },
+  {
+   "confidence": 1.0,
+   "end": "2026-12-10T00:00:00Z",
+   "event": "Quintessence Amber Rerun",
+   "event_id": "quintessence-amber-rerun-2026-11-11",
+   "monster": "Floogull",
+   "start": "2026-11-11T00:00:00Z",
+   "status": "confirmed"
+  },
+  {
+   "confidence": 1.0,
+   "end": "2026-12-10T00:00:00Z",
+   "event": "Quintessence Amber Rerun",
+   "event_id": "quintessence-amber-rerun-2026-11-11",
+   "monster": "Glowl",
+   "start": "2026-11-11T00:00:00Z",
+   "status": "confirmed"
+  },
+  {
+   "confidence": 1.0,
+   "end": "2026-12-10T00:00:00Z",
+   "event": "Quintessence Amber Rerun",
+   "event_id": "quintessence-amber-rerun-2026-11-11",
+   "monster": "Sooza",
+   "start": "2026-11-11T00:00:00Z",
+   "status": "confirmed"
+  },
+  {
+   "confidence": 1.0,
+   "end": "2026-12-10T00:00:00Z",
+   "event": "Quintessence Amber Rerun",
+   "event_id": "quintessence-amber-rerun-2026-11-11",
+   "monster": "Tring",
    "start": "2026-11-11T00:00:00Z",
    "status": "confirmed"
   },
@@ -66548,6 +66905,307 @@
    "status": "confirmed"
   },
   {
+   "confidence": 1.0,
+   "end": "2027-01-05T00:00:00Z",
+   "event": "Amber Reprise (Promotion)",
+   "event_id": "amber-reprise-promotion-2026-12-09",
+   "monster": "All Amber Island Monsters",
+   "start": "2026-12-09T00:00:00Z",
+   "status": "confirmed"
+  },
+  {
+   "confidence": 1.0,
+   "end": "2026-12-15T00:00:00Z",
+   "event": "New Epic Introduction",
+   "event_id": "new-epic-introduction-2026-12-09",
+   "monster": "Epic Wimmzies",
+   "start": "2026-12-09T00:00:00Z",
+   "status": "confirmed"
+  },
+  {
+   "confidence": 1.0,
+   "end": "2026-12-15T00:00:00Z",
+   "event": "Making Merry (Promotion)",
+   "event_id": "making-merry-promotion-2026-12-09",
+   "monster": "Epic Yool",
+   "start": "2026-12-09T00:00:00Z",
+   "status": "confirmed"
+  },
+  {
+   "confidence": 1.0,
+   "end": "2026-12-15T00:00:00Z",
+   "event": "Making Merry (Promotion)",
+   "event_id": "making-merry-promotion-2026-12-09",
+   "monster": "Rare Yool",
+   "start": "2026-12-09T00:00:00Z",
+   "status": "confirmed"
+  },
+  {
+   "confidence": 1.0,
+   "end": "2027-01-05T00:00:00Z",
+   "event": "Festival of Yay",
+   "event_id": "festival-of-yay-2026-12-09",
+   "monster": "Yool",
+   "start": "2026-12-09T00:00:00Z",
+   "status": "confirmed"
+  },
+  {
+   "confidence": 1.0,
+   "end": "2026-12-15T00:00:00Z",
+   "event": "Holiday Looks (Promotion)",
+   "event_id": "holiday-looks-promotion-2026-12-10",
+   "monster": "Epic Bowgart",
+   "start": "2026-12-10T00:00:00Z",
+   "status": "confirmed"
+  },
+  {
+   "confidence": 1.0,
+   "end": "2026-12-15T00:00:00Z",
+   "event": "Vibe Check (Promotion)",
+   "event_id": "vibe-check-promotion-2026-12-10",
+   "monster": "Epic Clamble",
+   "start": "2026-12-10T00:00:00Z",
+   "status": "confirmed"
+  },
+  {
+   "confidence": 1.0,
+   "end": "2026-12-15T00:00:00Z",
+   "event": "Vibe Check (Promotion)",
+   "event_id": "vibe-check-promotion-2026-12-10",
+   "monster": "Epic Drumpler",
+   "start": "2026-12-10T00:00:00Z",
+   "status": "confirmed"
+  },
+  {
+   "confidence": 1.0,
+   "end": "2026-12-15T00:00:00Z",
+   "event": "Holiday Looks (Promotion)",
+   "event_id": "holiday-looks-promotion-2026-12-10",
+   "monster": "Epic Furcorn",
+   "start": "2026-12-10T00:00:00Z",
+   "status": "confirmed"
+  },
+  {
+   "confidence": 1.0,
+   "end": "2026-12-15T00:00:00Z",
+   "event": "Holiday Looks (Promotion)",
+   "event_id": "holiday-looks-promotion-2026-12-10",
+   "monster": "Epic Maw",
+   "start": "2026-12-10T00:00:00Z",
+   "status": "confirmed"
+  },
+  {
+   "confidence": 0.8,
+   "end": "2026-12-15T00:00:00Z",
+   "event": null,
+   "event_id": null,
+   "monster": "Epic Mimic",
+   "source": "availability:Availability",
+   "start": "2026-12-10T00:00:00Z",
+   "status": "confirmed"
+  },
+  {
+   "confidence": 0.8,
+   "end": "2026-12-15T00:00:00Z",
+   "event": null,
+   "event_id": null,
+   "monster": "Epic PongPing",
+   "source": "availability:Availability",
+   "start": "2026-12-10T00:00:00Z",
+   "status": "confirmed"
+  },
+  {
+   "confidence": 1.0,
+   "end": "2026-12-15T00:00:00Z",
+   "event": "Holiday Looks (Promotion)",
+   "event_id": "holiday-looks-promotion-2026-12-10",
+   "monster": "Epic Potbelly",
+   "start": "2026-12-10T00:00:00Z",
+   "status": "confirmed"
+  },
+  {
+   "confidence": 1.0,
+   "end": "2026-12-15T00:00:00Z",
+   "event": "Vibe Check (Promotion)",
+   "event_id": "vibe-check-promotion-2026-12-10",
+   "monster": "Epic Pummel",
+   "start": "2026-12-10T00:00:00Z",
+   "status": "confirmed"
+  },
+  {
+   "confidence": 1.0,
+   "end": "2026-12-15T00:00:00Z",
+   "event": "Vibe Check (Promotion)",
+   "event_id": "vibe-check-promotion-2026-12-10",
+   "monster": "Epic Repatillo",
+   "start": "2026-12-10T00:00:00Z",
+   "status": "confirmed"
+  },
+  {
+   "confidence": 1.0,
+   "end": "2026-12-15T00:00:00Z",
+   "event": "Vibe Check (Promotion)",
+   "event_id": "vibe-check-promotion-2026-12-10",
+   "monster": "Epic Rootitoot",
+   "start": "2026-12-10T00:00:00Z",
+   "status": "confirmed"
+  },
+  {
+   "confidence": 1.0,
+   "end": "2026-12-15T00:00:00Z",
+   "event": "Vibe Check (Promotion)",
+   "event_id": "vibe-check-promotion-2026-12-10",
+   "monster": "Epic Scups",
+   "start": "2026-12-10T00:00:00Z",
+   "status": "confirmed"
+  },
+  {
+   "confidence": 1.0,
+   "end": "2026-12-15T00:00:00Z",
+   "event": "Vibe Check (Promotion)",
+   "event_id": "vibe-check-promotion-2026-12-10",
+   "monster": "Epic Shellbeat",
+   "start": "2026-12-10T00:00:00Z",
+   "status": "confirmed"
+  },
+  {
+   "confidence": 1.0,
+   "end": "2026-12-15T00:00:00Z",
+   "event": "Holiday Looks (Promotion)",
+   "event_id": "holiday-looks-promotion-2026-12-10",
+   "monster": "Epic Spunge",
+   "start": "2026-12-10T00:00:00Z",
+   "status": "confirmed"
+  },
+  {
+   "confidence": 1.0,
+   "end": "2026-12-15T00:00:00Z",
+   "event": "Vibe Check (Promotion)",
+   "event_id": "vibe-check-promotion-2026-12-10",
+   "monster": "Epic T-Rox",
+   "start": "2026-12-10T00:00:00Z",
+   "status": "confirmed"
+  },
+  {
+   "confidence": 1.0,
+   "end": "2026-12-15T00:00:00Z",
+   "event": "Vibe Check (Promotion)",
+   "event_id": "vibe-check-promotion-2026-12-10",
+   "monster": "Epic Ziggurab",
+   "start": "2026-12-10T00:00:00Z",
+   "status": "confirmed"
+  },
+  {
+   "confidence": 0.8,
+   "end": "2026-12-15T00:00:00Z",
+   "event": null,
+   "event_id": null,
+   "monster": "Rare Clamble",
+   "source": "availability:Availability/Rare",
+   "start": "2026-12-10T00:00:00Z",
+   "status": "confirmed"
+  },
+  {
+   "confidence": 0.8,
+   "end": "2026-12-15T00:00:00Z",
+   "event": null,
+   "event_id": null,
+   "monster": "Rare Congle",
+   "source": "availability:Availability/Rare",
+   "start": "2026-12-10T00:00:00Z",
+   "status": "confirmed"
+  },
+  {
+   "confidence": 0.8,
+   "end": "2026-12-15T00:00:00Z",
+   "event": null,
+   "event_id": null,
+   "monster": "Rare Drumpler",
+   "source": "availability:Availability/Rare",
+   "start": "2026-12-10T00:00:00Z",
+   "status": "confirmed"
+  },
+  {
+   "confidence": 0.8,
+   "end": "2026-12-15T00:00:00Z",
+   "event": null,
+   "event_id": null,
+   "monster": "Rare Mammott",
+   "source": "availability:Availability/Rare",
+   "start": "2026-12-10T00:00:00Z",
+   "status": "confirmed"
+  },
+  {
+   "confidence": 0.8,
+   "end": "2026-12-15T00:00:00Z",
+   "event": null,
+   "event_id": null,
+   "monster": "Rare Mimic",
+   "source": "availability:Availability",
+   "start": "2026-12-10T00:00:00Z",
+   "status": "confirmed"
+  },
+  {
+   "confidence": 0.8,
+   "end": "2026-12-15T00:00:00Z",
+   "event": null,
+   "event_id": null,
+   "monster": "Rare Pummel",
+   "source": "availability:Availability/Rare",
+   "start": "2026-12-10T00:00:00Z",
+   "status": "confirmed"
+  },
+  {
+   "confidence": 0.8,
+   "end": "2026-12-15T00:00:00Z",
+   "event": null,
+   "event_id": null,
+   "monster": "Rare Rootitoot",
+   "source": "availability:Availability/Rare",
+   "start": "2026-12-10T00:00:00Z",
+   "status": "confirmed"
+  },
+  {
+   "confidence": 0.8,
+   "end": "2026-12-15T00:00:00Z",
+   "event": null,
+   "event_id": null,
+   "monster": "Rare Scups",
+   "source": "availability:Availability/Rare",
+   "start": "2026-12-10T00:00:00Z",
+   "status": "confirmed"
+  },
+  {
+   "confidence": 0.8,
+   "end": "2026-12-15T00:00:00Z",
+   "event": null,
+   "event_id": null,
+   "monster": "Rare Shellbeat",
+   "source": "availability:Availability/Rare",
+   "start": "2026-12-10T00:00:00Z",
+   "status": "confirmed"
+  },
+  {
+   "confidence": 0.8,
+   "end": "2026-12-15T00:00:00Z",
+   "event": null,
+   "event_id": null,
+   "monster": "Rare T-Rox",
+   "source": "availability:Availability/Rare",
+   "start": "2026-12-10T00:00:00Z",
+   "status": "confirmed"
+  },
+  {
+   "confidence": 0.8,
+   "end": "2026-12-15T00:00:00Z",
+   "event": null,
+   "event_id": null,
+   "monster": "Rare Thumpies",
+   "source": "availability:Availability/Rare",
+   "start": "2026-12-10T00:00:00Z",
+   "status": "confirmed"
+  },
+  {
    "confidence": 0.7,
    "end": "2027-01-08T00:00:00Z",
    "event": "Festival of Yay Junior",
@@ -66562,15 +67220,6 @@
    "event": "Darkest Hour (Promotion)",
    "event_id": "darkest-hour-promotion-2026-12-11-pred",
    "monster": "Rares",
-   "start": "2026-12-11T00:00:00Z",
-   "status": "predicted"
-  },
-  {
-   "confidence": 0.6,
-   "end": "2027-01-07T00:00:00Z",
-   "event": "Festival of Yay",
-   "event_id": "festival-of-yay-2026-12-11-pred",
-   "monster": "Yool",
    "start": "2026-12-11T00:00:00Z",
    "status": "predicted"
   },
@@ -66594,29 +67243,20 @@
   },
   {
    "confidence": 1.0,
+   "end": "2026-12-22T00:00:00Z",
+   "event": "New Rare Introduction",
+   "event_id": "new-rare-introduction-2026-12-16",
+   "monster": "Rare Teeter-Tauter",
+   "start": "2026-12-16T00:00:00Z",
+   "status": "confirmed"
+  },
+  {
+   "confidence": 1.0,
    "end": "2027-01-07T00:00:00Z",
    "event": "The More the Merrier (Promotion)",
    "event_id": "the-more-the-merrier-promotion-2026-12-20-pred",
    "monster": "Seasonal Monsters",
    "start": "2026-12-20T00:00:00Z",
-   "status": "predicted"
-  },
-  {
-   "confidence": 0.7,
-   "end": "2027-01-05T00:00:00Z",
-   "event": "Making Merry (Promotion)",
-   "event_id": "making-merry-promotion-2026-12-21-pred",
-   "monster": "Epic Yool",
-   "start": "2026-12-21T00:00:00Z",
-   "status": "predicted"
-  },
-  {
-   "confidence": 0.7,
-   "end": "2027-01-05T00:00:00Z",
-   "event": "Making Merry (Promotion)",
-   "event_id": "making-merry-promotion-2026-12-21-pred",
-   "monster": "Rare Yool",
-   "start": "2026-12-21T00:00:00Z",
    "status": "predicted"
   },
   {
@@ -67574,20 +68214,20 @@
    "status": "predicted"
   },
   {
-   "confidence": 0.33,
-   "end": "2027-05-25T00:00:00Z",
-   "event": "New Epic Introduction",
-   "event_id": "new-epic-introduction-2027-05-17-pred",
-   "monster": "Epic Gob",
-   "start": "2027-05-17T00:00:00Z",
-   "status": "predicted"
-  },
-  {
    "confidence": 0.55,
    "end": "2027-05-25T00:00:00Z",
    "event": "Super Science (Promotion)",
    "event_id": "super-science-promotion-2027-05-20-pred",
    "monster": "Epic Spurrit",
+   "start": "2027-05-20T00:00:00Z",
+   "status": "predicted"
+  },
+  {
+   "confidence": 0.33,
+   "end": "2027-05-28T00:00:00Z",
+   "event": "New Epic Introduction",
+   "event_id": "new-epic-introduction-2027-05-20-pred",
+   "monster": "Epic Wimmzies",
    "start": "2027-05-20T00:00:00Z",
    "status": "predicted"
   },
@@ -67853,33 +68493,6 @@
    "status": "predicted"
   },
   {
-   "confidence": 0.51,
-   "end": "2027-07-10T00:00:00Z",
-   "event": "Quintessence Amber Rerun",
-   "event_id": "quintessence-amber-rerun-2027-06-11-pred",
-   "monster": "Candelavra",
-   "start": "2027-06-11T00:00:00Z",
-   "status": "predicted"
-  },
-  {
-   "confidence": 0.51,
-   "end": "2027-07-10T00:00:00Z",
-   "event": "Quintessence Amber Rerun",
-   "event_id": "quintessence-amber-rerun-2027-06-11-pred",
-   "monster": "Floogull",
-   "start": "2027-06-11T00:00:00Z",
-   "status": "predicted"
-  },
-  {
-   "confidence": 0.51,
-   "end": "2027-07-10T00:00:00Z",
-   "event": "Quintessence Amber Rerun",
-   "event_id": "quintessence-amber-rerun-2027-06-11-pred",
-   "monster": "Glowl",
-   "start": "2027-06-11T00:00:00Z",
-   "status": "predicted"
-  },
-  {
    "confidence": 0.7,
    "end": "2027-06-16T00:00:00Z",
    "event": "A Rare Spark (Promotion)",
@@ -67890,20 +68503,29 @@
   },
   {
    "confidence": 0.51,
-   "end": "2027-07-10T00:00:00Z",
+   "end": "2027-07-11T00:00:00Z",
    "event": "Quintessence Amber Rerun",
-   "event_id": "quintessence-amber-rerun-2027-06-11-pred",
-   "monster": "Tring",
-   "start": "2027-06-11T00:00:00Z",
+   "event_id": "quintessence-amber-rerun-2027-06-12-pred",
+   "monster": "Candelavra",
+   "start": "2027-06-12T00:00:00Z",
    "status": "predicted"
   },
   {
    "confidence": 0.51,
-   "end": "2027-07-10T00:00:00Z",
+   "end": "2027-07-11T00:00:00Z",
    "event": "Quintessence Amber Rerun",
-   "event_id": "quintessence-amber-rerun-2027-06-11-pred",
-   "monster": "Whaddle",
-   "start": "2027-06-11T00:00:00Z",
+   "event_id": "quintessence-amber-rerun-2027-06-12-pred",
+   "monster": "Floogull",
+   "start": "2027-06-12T00:00:00Z",
+   "status": "predicted"
+  },
+  {
+   "confidence": 0.51,
+   "end": "2027-07-11T00:00:00Z",
+   "event": "Quintessence Amber Rerun",
+   "event_id": "quintessence-amber-rerun-2027-06-12-pred",
+   "monster": "Glowl",
+   "start": "2027-06-12T00:00:00Z",
    "status": "predicted"
   },
   {
@@ -67912,6 +68534,24 @@
    "event": "t Want to Myth a Thing (Promotion)",
    "event_id": "t-want-to-myth-a-thing-promotion-2027-06-12-pred",
    "monster": "Mythicals",
+   "start": "2027-06-12T00:00:00Z",
+   "status": "predicted"
+  },
+  {
+   "confidence": 0.51,
+   "end": "2027-07-11T00:00:00Z",
+   "event": "Quintessence Amber Rerun",
+   "event_id": "quintessence-amber-rerun-2027-06-12-pred",
+   "monster": "Tring",
+   "start": "2027-06-12T00:00:00Z",
+   "status": "predicted"
+  },
+  {
+   "confidence": 0.51,
+   "end": "2027-07-11T00:00:00Z",
+   "event": "Quintessence Amber Rerun",
+   "event_id": "quintessence-amber-rerun-2027-06-12-pred",
+   "monster": "Whaddle",
    "start": "2027-06-12T00:00:00Z",
    "status": "predicted"
   },
@@ -68150,15 +68790,6 @@
    "status": "predicted"
   },
   {
-   "confidence": 0.6,
-   "end": "2027-07-22T00:00:00Z",
-   "event": "New Rare Introduction",
-   "event_id": "new-rare-introduction-2027-07-16-pred",
-   "monster": "Rare Congle",
-   "start": "2027-07-16T00:00:00Z",
-   "status": "predicted"
-  },
-  {
    "confidence": 0.55,
    "end": "2027-07-22T00:00:00Z",
    "event": "Which Way to the Beach? (Promotion)",
@@ -68282,6 +68913,15 @@
    "event_id": "to-go-promotion-2027-07-18-pred",
    "monster": "Rare Hoola",
    "start": "2027-07-18T00:00:00Z",
+   "status": "predicted"
+  },
+  {
+   "confidence": 0.6,
+   "end": "2027-07-29T00:00:00Z",
+   "event": "New Rare Introduction",
+   "event_id": "new-rare-introduction-2027-07-23-pred",
+   "monster": "Rare Congle",
+   "start": "2027-07-23T00:00:00Z",
    "status": "predicted"
   },
   {
@@ -69401,6 +70041,15 @@
    "status": "predicted"
   },
   {
+   "confidence": 0.6,
+   "end": "2028-01-06T00:00:00Z",
+   "event": "Festival of Yay",
+   "event_id": "festival-of-yay-2027-12-10-pred",
+   "monster": "Yool",
+   "start": "2027-12-10T00:00:00Z",
+   "status": "predicted"
+  },
+  {
    "confidence": 0.7,
    "end": "2028-01-08T00:00:00Z",
    "event": "Festival of Yay Junior",
@@ -69410,20 +70059,47 @@
    "status": "predicted"
   },
   {
+   "confidence": 0.55,
+   "end": "2027-12-16T00:00:00Z",
+   "event": "Holiday Looks (Promotion)",
+   "event_id": "holiday-looks-promotion-2027-12-11-pred",
+   "monster": "Epic Bowgart",
+   "start": "2027-12-11T00:00:00Z",
+   "status": "predicted"
+  },
+  {
+   "confidence": 0.55,
+   "end": "2027-12-16T00:00:00Z",
+   "event": "Holiday Looks (Promotion)",
+   "event_id": "holiday-looks-promotion-2027-12-11-pred",
+   "monster": "Epic Furcorn",
+   "start": "2027-12-11T00:00:00Z",
+   "status": "predicted"
+  },
+  {
+   "confidence": 0.55,
+   "end": "2027-12-16T00:00:00Z",
+   "event": "Holiday Looks (Promotion)",
+   "event_id": "holiday-looks-promotion-2027-12-11-pred",
+   "monster": "Epic Potbelly",
+   "start": "2027-12-11T00:00:00Z",
+   "status": "predicted"
+  },
+  {
+   "confidence": 0.55,
+   "end": "2027-12-16T00:00:00Z",
+   "event": "Holiday Looks (Promotion)",
+   "event_id": "holiday-looks-promotion-2027-12-11-pred",
+   "monster": "Epic Spunge",
+   "start": "2027-12-11T00:00:00Z",
+   "status": "predicted"
+  },
+  {
    "confidence": 1.0,
    "end": "2027-12-16T00:00:00Z",
    "event": "Darkest Hour (Promotion)",
    "event_id": "darkest-hour-promotion-2027-12-11-pred",
    "monster": "Rares",
-   "start": "2027-12-11T00:00:00Z",
-   "status": "predicted"
-  },
-  {
-   "confidence": 0.6,
-   "end": "2028-01-07T00:00:00Z",
-   "event": "Festival of Yay",
-   "event_id": "festival-of-yay-2027-12-11-pred",
-   "monster": "Yool",
    "start": "2027-12-11T00:00:00Z",
    "status": "predicted"
   },
@@ -69455,8 +70131,8 @@
    "status": "predicted"
   },
   {
-   "confidence": 0.7,
-   "end": "2028-01-05T00:00:00Z",
+   "confidence": 0.85,
+   "end": "2028-01-02T00:00:00Z",
    "event": "Making Merry (Promotion)",
    "event_id": "making-merry-promotion-2027-12-21-pred",
    "monster": "Epic Yool",
@@ -69464,8 +70140,8 @@
    "status": "predicted"
   },
   {
-   "confidence": 0.7,
-   "end": "2028-01-05T00:00:00Z",
+   "confidence": 0.85,
+   "end": "2028-01-02T00:00:00Z",
    "event": "Making Merry (Promotion)",
    "event_id": "making-merry-promotion-2027-12-21-pred",
    "monster": "Rare Yool",
@@ -69510,16 +70186,16 @@
   }
  ],
  "stats": {
-  "announced": 3,
-  "availability_rows": 1621,
+  "announced": 7,
+  "availability_rows": 1633,
   "event_pages": 0,
-  "events": 1578,
+  "events": 1590,
   "monsters": 0,
   "sources": {
    "bbb": 10,
    "bluesky/mysingingmonsters.com": 44,
-   "history/2026": 1,
-   "history/2027": 0,
+   "history/2026": 3,
+   "history/2027": 1,
    "posts": 74,
    "roadmap": 8,
    "steam": 20
