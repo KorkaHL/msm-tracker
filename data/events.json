@@ -35340,47 +35340,6 @@
    "url": "https://mysingingmonsters.fandom.com/wiki/Festival_of_Yay"
   },
   {
-   "announced_at": "2026-11-20T20:01:25Z",
-   "confidence": 1.0,
-   "description": "It's REAL! The anticipated new Clubbox Act, \"Albuquirky!\" is heading to stage December 9th 🤩 Keep a close eye on our socials in the coming weeks for more teasers and clues on this upcoming Act 👀@alfredyankovic #mysingingmonsters #weirdal #weirdalyankovic #alyankovic #gaming",
-   "end": "2026-12-10T00:00:00Z",
-   "first_seen": "2026-11-20T20:24:23Z",
-   "id": "ann-bluesky-3n2reus3hw-2026-12-09",
-   "kind": "other",
-   "monsters": [],
-   "open_ended": true,
-   "precision": "day",
-   "series": "it-s-real-the-anticipated-new-clubbox-act-albuquirky-is-heading-to-stage",
-   "source": "bluesky:3n2reus3hwb2z",
-   "start": "2026-12-09T00:00:00Z",
-   "status": "announced",
-   "tags": [],
-   "title": "It's REAL! The anticipated new Clubbox Act, \"Albuquirky!\" is heading to stage…",
-   "url": "https://bsky.app/profile/mysingingmonsters.com/post/3n2reus3hwb2z"
-  },
-  {
-   "announced_at": "2026-12-07T17:01:19Z",
-   "confidence": 1.0,
-   "description": "Join the Monster-Handlers for the LAST MSM Live of the year on Wednesday, December 9th at 5PM (ET) LIVE🔴 Say hi to the Monster-Handlers and chat about this week's exciting update🤩",
-   "end": "2026-12-10T00:00:00Z",
-   "first_seen": "2026-12-07T22:54:43Z",
-   "id": "ann-bluesky-3n43sqfwxo-2026-12-09",
-   "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:mtzaai2t4hgjptsmv5m7l5xr/bafkreibauok5vuzy42p6q3rk5wyb4vjsxkboiexxya7qogqd67h7xucjb4",
-   "kind": "update",
-   "monsters": [],
-   "open_ended": true,
-   "precision": "day",
-   "series": "join-the-monster-handlers-for-the-last-msm-live-of-the-year-on-wednesday",
-   "source": "bluesky:3n43sqfwxo62e",
-   "start": "2026-12-09T00:00:00Z",
-   "status": "announced",
-   "tags": [
-    "update"
-   ],
-   "title": "Join the Monster-Handlers for the LAST MSM Live of the year on Wednesday,…",
-   "url": "https://bsky.app/profile/mysingingmonsters.com/post/3n43sqfwxo62e"
-  },
-  {
    "confidence": 1.0,
    "description": "",
    "end": "2026-12-15T00:00:00Z",
@@ -35485,26 +35444,6 @@
    ],
    "title": "Holiday Looks (Promotion)",
    "url": "https://mysingingmonsters.fandom.com/wiki/Festival_of_Yay"
-  },
-  {
-   "confidence": 1.0,
-   "description": "Rare Teeter-Tauter became possible to tune up on Ethereal Workshop, but was not yet made available.",
-   "end": "2026-12-11T00:00:00Z",
-   "first_seen": "2026-12-10T18:17:00Z",
-   "id": "hist-2026-12-10-a19d1e",
-   "kind": "other",
-   "monsters": [],
-   "open_ended": true,
-   "precision": "day",
-   "series": "rare-teeter-tauter-became-possible-to-tune-up-on-ethereal-wo",
-   "source": "history:2026",
-   "start": "2026-12-10T00:00:00Z",
-   "status": "announced",
-   "tags": [
-    "ethereal"
-   ],
-   "title": "Rare Teeter-Tauter became possible to tune up on Ethereal Workshop, but was not yet made a",
-   "url": "https://mysingingmonsters.fandom.com/wiki/History/2026"
   },
   {
    "confidence": 1.0,
@@ -40551,7 +40490,7 @@
    "url": "https://mysingingmonsters.fandom.com/wiki/Rare_Whiz-bang"
   }
  ],
- "generated_at": "2026-12-10T18:17:00Z",
+ "generated_at": "2026-12-11T09:17:46Z",
  "roadmap": {
   "monsters": [
    {
@@ -70186,15 +70125,15 @@
   }
  ],
  "stats": {
-  "announced": 7,
+  "announced": 4,
   "availability_rows": 1633,
   "event_pages": 0,
-  "events": 1590,
+  "events": 1587,
   "monsters": 0,
   "sources": {
    "bbb": 10,
    "bluesky/mysingingmonsters.com": 44,
-   "history/2026": 3,
+   "history/2026": 2,
    "history/2027": 1,
    "posts": 74,
    "roadmap": 8,
