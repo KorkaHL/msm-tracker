@@ -34814,7 +34814,6 @@
    "end": "2026-11-17T00:00:00Z",
    "first_seen": "2026-11-12T19:56:59Z",
    "id": "dream-come-true-promotion-2026-11-12",
-   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/8/81/Epic_Knurv_%28Playing%29.png/revision/latest?cb=20260204073608",
    "kind": "promotion",
    "monsters": [
     "Epic Knurv"
@@ -35478,31 +35477,6 @@
    "url": "https://mysingingmonsters.fandom.com/wiki/Albuquirky!"
   },
   {
-   "confidence": 0.51,
-   "description": "",
-   "end": "2026-12-17T00:00:00Z",
-   "first_seen": "1970-01-01T00:00:00Z",
-   "id": "raring-is-caring-promotion-2026-12-12-pred",
-   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/1/1b/RareYoolIdle.gif/revision/latest?cb=20241118161424",
-   "kind": "promotion",
-   "monsters": [
-    "Rare Yool"
-   ],
-   "parent": "",
-   "precision": "day",
-   "section": "Availability",
-   "series": "raring-is-caring-promotion",
-   "source": "prediction:4y,spread=16d",
-   "start": "2026-12-12T00:00:00Z",
-   "status": "predicted",
-   "tags": [
-    "monsters",
-    "promotion"
-   ],
-   "title": "Raring is Caring (Promotion)",
-   "url": "https://mysingingmonsters.fandom.com/wiki/Rare_Yool"
-  },
-  {
    "confidence": 0.55,
    "description": "",
    "end": "2027-01-05T00:00:00Z",
@@ -35551,24 +35525,6 @@
    ],
    "title": "New Rare Introduction",
    "url": "https://mysingingmonsters.fandom.com/wiki/Rare_Teeter-Tauter"
-  },
-  {
-   "confidence": 1.0,
-   "description": "Rare Teeter-Tauter was made available on Mech Islet and Crystal Islet.",
-   "end": "2026-12-17T00:00:00Z",
-   "first_seen": "2026-12-16T21:06:10Z",
-   "id": "hist-2026-12-16-fef5dc",
-   "kind": "other",
-   "monsters": [],
-   "open_ended": true,
-   "precision": "day",
-   "series": "rare-teeter-tauter-was-made-available-on-mech-islet-and-crys",
-   "source": "history:2026",
-   "start": "2026-12-16T00:00:00Z",
-   "status": "announced",
-   "tags": [],
-   "title": "Rare Teeter-Tauter was made available on Mech Islet and Crystal Islet",
-   "url": "https://mysingingmonsters.fandom.com/wiki/History/2026"
   },
   {
    "confidence": 1.0,
@@ -40425,7 +40381,7 @@
    "url": "https://mysingingmonsters.fandom.com/wiki/Rare_Whiz-bang"
   }
  ],
- "generated_at": "2026-12-16T21:06:10Z",
+ "generated_at": "2026-12-17T01:47:25Z",
  "roadmap": {
   "monsters": [
    {
@@ -67089,15 +67045,6 @@
    "status": "predicted"
   },
   {
-   "confidence": 0.51,
-   "end": "2026-12-17T00:00:00Z",
-   "event": "Raring is Caring (Promotion)",
-   "event_id": "raring-is-caring-promotion-2026-12-12-pred",
-   "monster": "Rare Yool",
-   "start": "2026-12-12T00:00:00Z",
-   "status": "predicted"
-  },
-  {
    "confidence": 0.55,
    "end": "2027-01-05T00:00:00Z",
    "event": "Festival of Yay (Promotion)",
@@ -70051,15 +69998,15 @@
   }
  ],
  "stats": {
-  "announced": 2,
+  "announced": 1,
   "availability_rows": 1633,
   "event_pages": 0,
-  "events": 1584,
+  "events": 1582,
   "monsters": 0,
   "sources": {
    "bbb": 10,
    "bluesky/mysingingmonsters.com": 44,
-   "history/2026": 1,
+   "history/2026": 0,
    "history/2027": 1,
    "posts": 74,
    "roadmap": 8,
