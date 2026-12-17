@@ -35529,6 +35529,31 @@
   {
    "confidence": 1.0,
    "description": "",
+   "end": "2026-12-22T00:00:00Z",
+   "first_seen": "2026-12-17T17:56:05Z",
+   "id": "darkest-hour-promotion-2026-12-17",
+   "kind": "promotion",
+   "monsters": [
+    "All Epics"
+   ],
+   "occasion": "'Darkest Hour' Promotion",
+   "parent": "",
+   "precision": "day",
+   "section": "Availability",
+   "series": "darkest-hour-promotion",
+   "source": "Availability/Epic:Availability",
+   "start": "2026-12-17T00:00:00Z",
+   "status": "confirmed",
+   "tags": [
+    "monsters",
+    "promotion"
+   ],
+   "title": "Darkest Hour (Promotion)",
+   "url": "https://mysingingmonsters.fandom.com/wiki/All_Epics"
+  },
+  {
+   "confidence": 1.0,
+   "description": "",
    "end": "2027-01-07T00:00:00Z",
    "first_seen": "1970-01-01T00:00:00Z",
    "id": "the-more-the-merrier-promotion-2026-12-20-pred",
@@ -40151,31 +40176,6 @@
    "url": "https://mysingingmonsters.fandom.com/wiki/Festival_of_Yay_Junior"
   },
   {
-   "confidence": 1.0,
-   "description": "",
-   "end": "2027-12-16T00:00:00Z",
-   "first_seen": "2026-11-06T01:34:39Z",
-   "id": "darkest-hour-promotion-2027-12-11-pred",
-   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/e/ef/Festival_of_Yay_Element.png/revision/latest?cb=20221101151829",
-   "kind": "promotion",
-   "monsters": [
-    "Rares"
-   ],
-   "parent": "Festival of Yay 2021",
-   "precision": "day",
-   "section": "Availability",
-   "series": "darkest-hour-promotion",
-   "source": "prediction:5y,spread=12d",
-   "start": "2027-12-11T00:00:00Z",
-   "status": "predicted",
-   "tags": [
-    "monsters",
-    "promotion"
-   ],
-   "title": "Darkest Hour (Promotion)",
-   "url": "https://mysingingmonsters.fandom.com/wiki/Festival_of_Yay"
-  },
-  {
    "confidence": 0.55,
    "description": "",
    "end": "2027-12-16T00:00:00Z",
@@ -40227,6 +40227,31 @@
    ],
    "title": "Raring is Caring (Promotion)",
    "url": "https://mysingingmonsters.fandom.com/wiki/Rare_Yool"
+  },
+  {
+   "confidence": 1.0,
+   "description": "",
+   "end": "2027-12-18T00:00:00Z",
+   "first_seen": "2026-12-17T17:56:05Z",
+   "id": "darkest-hour-promotion-2027-12-13-pred",
+   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/e/ef/Festival_of_Yay_Element.png/revision/latest?cb=20221101151829",
+   "kind": "promotion",
+   "monsters": [
+    "Rares"
+   ],
+   "parent": "Festival of Yay 2021",
+   "precision": "day",
+   "section": "Availability",
+   "series": "darkest-hour-promotion",
+   "source": "prediction:6y,spread=12d",
+   "start": "2027-12-13T00:00:00Z",
+   "status": "predicted",
+   "tags": [
+    "monsters",
+    "promotion"
+   ],
+   "title": "Darkest Hour (Promotion)",
+   "url": "https://mysingingmonsters.fandom.com/wiki/Festival_of_Yay"
   },
   {
    "confidence": 0.55,
@@ -40381,7 +40406,7 @@
    "url": "https://mysingingmonsters.fandom.com/wiki/Rare_Whiz-bang"
   }
  ],
- "generated_at": "2026-12-17T01:47:25Z",
+ "generated_at": "2026-12-17T17:56:05Z",
  "roadmap": {
   "monsters": [
    {
@@ -67064,6 +67089,25 @@
   },
   {
    "confidence": 1.0,
+   "end": "2026-12-22T00:00:00Z",
+   "event": "Darkest Hour (Promotion)",
+   "event_id": "darkest-hour-promotion-2026-12-17",
+   "monster": "All Epics",
+   "start": "2026-12-17T00:00:00Z",
+   "status": "confirmed"
+  },
+  {
+   "confidence": 0.8,
+   "end": "2026-12-22T00:00:00Z",
+   "event": null,
+   "event_id": null,
+   "monster": "All Single and Double Element Rares",
+   "source": "availability:Availability/Rare",
+   "start": "2026-12-17T00:00:00Z",
+   "status": "confirmed"
+  },
+  {
+   "confidence": 1.0,
    "end": "2027-01-07T00:00:00Z",
    "event": "The More the Merrier (Promotion)",
    "event_id": "the-more-the-merrier-promotion-2026-12-20-pred",
@@ -69907,21 +69951,21 @@
    "status": "predicted"
   },
   {
-   "confidence": 1.0,
-   "end": "2027-12-16T00:00:00Z",
-   "event": "Darkest Hour (Promotion)",
-   "event_id": "darkest-hour-promotion-2027-12-11-pred",
-   "monster": "Rares",
-   "start": "2027-12-11T00:00:00Z",
-   "status": "predicted"
-  },
-  {
    "confidence": 0.51,
    "end": "2027-12-17T00:00:00Z",
    "event": "Raring is Caring (Promotion)",
    "event_id": "raring-is-caring-promotion-2027-12-12-pred",
    "monster": "Rare Yool",
    "start": "2027-12-12T00:00:00Z",
+   "status": "predicted"
+  },
+  {
+   "confidence": 1.0,
+   "end": "2027-12-18T00:00:00Z",
+   "event": "Darkest Hour (Promotion)",
+   "event_id": "darkest-hour-promotion-2027-12-13-pred",
+   "monster": "Rares",
+   "start": "2027-12-13T00:00:00Z",
    "status": "predicted"
   },
   {
@@ -69999,9 +70043,9 @@
  ],
  "stats": {
   "announced": 1,
-  "availability_rows": 1633,
+  "availability_rows": 1635,
   "event_pages": 0,
-  "events": 1582,
+  "events": 1583,
   "monsters": 0,
   "sources": {
    "bbb": 10,
