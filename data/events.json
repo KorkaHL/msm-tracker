@@ -32886,8 +32886,8 @@
     "Epic PomPom",
     "Epic Clamble"
    ],
-   "occasion": "'Which Way to the Beach?' Promotion (SummerSong 2025)",
-   "parent": "SummerSong 2025",
+   "occasion": "'Which Way to the Beach?' Promotion (SummerSong 2026)",
+   "parent": "SummerSong 2026",
    "precision": "day",
    "section": "Availability",
    "series": "which-way-to-the-beach-promotion",
@@ -35553,27 +35553,28 @@
   {
    "confidence": 1.0,
    "description": "",
-   "end": "2027-01-07T00:00:00Z",
-   "first_seen": "1970-01-01T00:00:00Z",
-   "id": "the-more-the-merrier-promotion-2026-12-20-pred",
-   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/f/fe/Seasonal_Monsters.png/revision/latest/scale-to-width-down/600?cb=20260506215015",
+   "end": "2027-01-05T00:00:00Z",
+   "first_seen": "2026-12-21T21:04:52Z",
+   "id": "the-more-the-merrier-promotion-2026-12-21",
+   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/e/ef/Festival_of_Yay_Element.png/revision/latest?cb=20221101151829",
    "kind": "promotion",
    "monsters": [
-    "Seasonal Monsters"
+    "All Rare Monsters"
    ],
-   "parent": "",
+   "occasion": "'The More the Merrier' Promotion (Festival of Yay 2026)",
+   "parent": "Festival of Yay 2026",
    "precision": "day",
    "section": "Availability",
    "series": "the-more-the-merrier-promotion",
-   "source": "prediction:6y,spread=7d",
-   "start": "2026-12-20T00:00:00Z",
-   "status": "predicted",
+   "source": "Availability/Epic:Availability",
+   "start": "2026-12-21T00:00:00Z",
+   "status": "confirmed",
    "tags": [
     "monsters",
     "promotion"
    ],
    "title": "The More the Merrier (Promotion)",
-   "url": "https://mysingingmonsters.fandom.com/wiki/Seasonal_Monsters"
+   "url": "https://mysingingmonsters.fandom.com/wiki/Festival_of_Yay"
   },
   {
    "confidence": 0.55,
@@ -38226,7 +38227,7 @@
     "Epic PomPom",
     "Epic Clamble"
    ],
-   "parent": "SummerSong 2025",
+   "parent": "SummerSong 2026",
    "precision": "day",
    "section": "Availability",
    "series": "which-way-to-the-beach-promotion",
@@ -40278,31 +40279,6 @@
    "url": "https://mysingingmonsters.fandom.com/wiki/Festival_of_Yay"
   },
   {
-   "confidence": 1.0,
-   "description": "",
-   "end": "2028-01-07T00:00:00Z",
-   "first_seen": "2026-11-15T06:36:13Z",
-   "id": "the-more-the-merrier-promotion-2027-12-20-pred",
-   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/f/fe/Seasonal_Monsters.png/revision/latest/scale-to-width-down/600?cb=20260506215015",
-   "kind": "promotion",
-   "monsters": [
-    "Seasonal Monsters"
-   ],
-   "parent": "",
-   "precision": "day",
-   "section": "Availability",
-   "series": "the-more-the-merrier-promotion",
-   "source": "prediction:6y,spread=7d",
-   "start": "2027-12-20T00:00:00Z",
-   "status": "predicted",
-   "tags": [
-    "monsters",
-    "promotion"
-   ],
-   "title": "The More the Merrier (Promotion)",
-   "url": "https://mysingingmonsters.fandom.com/wiki/Seasonal_Monsters"
-  },
-  {
    "confidence": 0.85,
    "description": "",
    "end": "2028-01-02T00:00:00Z",
@@ -40327,6 +40303,31 @@
    ],
    "title": "Making Merry (Promotion)",
    "url": "https://mysingingmonsters.fandom.com/wiki/Rare_Yool"
+  },
+  {
+   "confidence": 1.0,
+   "description": "",
+   "end": "2028-01-06T00:00:00Z",
+   "first_seen": "2026-12-21T21:04:52Z",
+   "id": "the-more-the-merrier-promotion-2027-12-21-pred",
+   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/f/fe/Seasonal_Monsters.png/revision/latest/scale-to-width-down/600?cb=20260506215015",
+   "kind": "promotion",
+   "monsters": [
+    "Seasonal Monsters"
+   ],
+   "parent": "",
+   "precision": "day",
+   "section": "Availability",
+   "series": "the-more-the-merrier-promotion",
+   "source": "prediction:7y,spread=7d",
+   "start": "2027-12-21T00:00:00Z",
+   "status": "predicted",
+   "tags": [
+    "monsters",
+    "promotion"
+   ],
+   "title": "The More the Merrier (Promotion)",
+   "url": "https://mysingingmonsters.fandom.com/wiki/Seasonal_Monsters"
   },
   {
    "confidence": 0.55,
@@ -40405,7 +40406,7 @@
    "url": "https://mysingingmonsters.fandom.com/wiki/Rare_Whiz-bang"
   }
  ],
- "generated_at": "2026-12-21T00:24:37Z",
+ "generated_at": "2026-12-21T21:04:52Z",
  "roadmap": {
   "monsters": [
    {
@@ -67107,12 +67108,12 @@
   },
   {
    "confidence": 1.0,
-   "end": "2027-01-07T00:00:00Z",
+   "end": "2027-01-05T00:00:00Z",
    "event": "The More the Merrier (Promotion)",
-   "event_id": "the-more-the-merrier-promotion-2026-12-20-pred",
-   "monster": "Seasonal Monsters",
-   "start": "2026-12-20T00:00:00Z",
-   "status": "predicted"
+   "event_id": "the-more-the-merrier-promotion-2026-12-21",
+   "monster": "All Rare Monsters",
+   "start": "2026-12-21T00:00:00Z",
+   "status": "confirmed"
   },
   {
    "confidence": 0.55,
@@ -69977,15 +69978,6 @@
    "status": "predicted"
   },
   {
-   "confidence": 1.0,
-   "end": "2028-01-07T00:00:00Z",
-   "event": "The More the Merrier (Promotion)",
-   "event_id": "the-more-the-merrier-promotion-2027-12-20-pred",
-   "monster": "Seasonal Monsters",
-   "start": "2027-12-20T00:00:00Z",
-   "status": "predicted"
-  },
-  {
    "confidence": 0.85,
    "end": "2028-01-02T00:00:00Z",
    "event": "Making Merry (Promotion)",
@@ -70000,6 +69992,15 @@
    "event": "Making Merry (Promotion)",
    "event_id": "making-merry-promotion-2027-12-21-pred",
    "monster": "Rare Yool",
+   "start": "2027-12-21T00:00:00Z",
+   "status": "predicted"
+  },
+  {
+   "confidence": 1.0,
+   "end": "2028-01-06T00:00:00Z",
+   "event": "The More the Merrier (Promotion)",
+   "event_id": "the-more-the-merrier-promotion-2027-12-21-pred",
+   "monster": "Seasonal Monsters",
    "start": "2027-12-21T00:00:00Z",
    "status": "predicted"
   },
@@ -70042,7 +70043,7 @@
  ],
  "stats": {
   "announced": 1,
-  "availability_rows": 1635,
+  "availability_rows": 1637,
   "event_pages": 0,
   "events": 1583,
   "monsters": 0,
