@@ -35577,6 +35577,59 @@
    "url": "https://mysingingmonsters.fandom.com/wiki/Festival_of_Yay"
   },
   {
+   "confidence": 1.0,
+   "description": "",
+   "end": "2026-12-29T00:00:00Z",
+   "first_seen": "2026-12-23T19:01:05Z",
+   "id": "making-merry-promotion-2026-12-23",
+   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/1/1b/RareYoolIdle.gif/revision/latest?cb=20241118161424",
+   "kind": "promotion",
+   "monsters": [
+    "Rare Yool",
+    "Epic Yool"
+   ],
+   "occasion": "'Making Merry' Promotion (Festival of Yay 2026)",
+   "parent": "Festival of Yay 2026",
+   "precision": "day",
+   "section": "Availability",
+   "series": "making-merry-promotion",
+   "source": "Availability/Seasonal:Availability",
+   "start": "2026-12-23T00:00:00Z",
+   "status": "confirmed",
+   "tags": [
+    "monsters",
+    "promotion"
+   ],
+   "title": "Making Merry (Promotion)",
+   "url": "https://mysingingmonsters.fandom.com/wiki/Festival_of_Yay"
+  },
+  {
+   "confidence": 1.0,
+   "description": "",
+   "end": "2026-12-29T00:00:00Z",
+   "first_seen": "2026-12-23T19:01:05Z",
+   "id": "song-in-your-heart-promotion-2026-12-23",
+   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/e/ef/Festival_of_Yay_Element.png/revision/latest?cb=20221101151829",
+   "kind": "promotion",
+   "monsters": [
+    "All Seasonals"
+   ],
+   "occasion": "'Song in Your Heart' Promotion (Festival of Yay 2026)",
+   "parent": "Festival of Yay 2026",
+   "precision": "day",
+   "section": "Availability",
+   "series": "song-in-your-heart-promotion",
+   "source": "Availability/Seasonal:Availability",
+   "start": "2026-12-23T00:00:00Z",
+   "status": "confirmed",
+   "tags": [
+    "monsters",
+    "promotion"
+   ],
+   "title": "Song in Your Heart (Promotion)",
+   "url": "https://mysingingmonsters.fandom.com/wiki/Festival_of_Yay"
+  },
+  {
    "confidence": 0.55,
    "description": "",
    "end": "2026-12-31T00:00:00Z",
@@ -35601,31 +35654,6 @@
    ],
    "title": "Myth & Kin (Promotion)",
    "url": "https://mysingingmonsters.fandom.com/wiki/Festival_of_Yay_Junior"
-  },
-  {
-   "confidence": 0.7,
-   "description": "",
-   "end": "2026-12-31T00:00:00Z",
-   "first_seen": "1970-01-01T00:00:00Z",
-   "id": "song-in-your-heart-promotion-2026-12-25-pred",
-   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/f/fe/Seasonal_Monsters.png/revision/latest/scale-to-width-down/600?cb=20260506215015",
-   "kind": "promotion",
-   "monsters": [
-    "Seasonals"
-   ],
-   "parent": "Festival of Yay 2023",
-   "precision": "day",
-   "section": "Availability",
-   "series": "song-in-your-heart-promotion",
-   "source": "prediction:3y,spread=1d",
-   "start": "2026-12-25T00:00:00Z",
-   "status": "predicted",
-   "tags": [
-    "monsters",
-    "promotion"
-   ],
-   "title": "Song in Your Heart (Promotion)",
-   "url": "https://mysingingmonsters.fandom.com/wiki/Seasonals"
   },
   {
    "confidence": 0.7,
@@ -40281,7 +40309,7 @@
   {
    "confidence": 0.85,
    "description": "",
-   "end": "2028-01-02T00:00:00Z",
+   "end": "2027-12-29T00:00:00Z",
    "first_seen": "2026-11-16T06:33:23Z",
    "id": "making-merry-promotion-2027-12-21-pred",
    "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/1/1b/RareYoolIdle.gif/revision/latest?cb=20241118161424",
@@ -40294,7 +40322,7 @@
    "precision": "day",
    "section": "Availability",
    "series": "making-merry-promotion",
-   "source": "prediction:4y,spread=13d",
+   "source": "prediction:4y,spread=14d",
    "start": "2027-12-21T00:00:00Z",
    "status": "predicted",
    "tags": [
@@ -40356,7 +40384,7 @@
    "url": "https://mysingingmonsters.fandom.com/wiki/Festival_of_Yay_Junior"
   },
   {
-   "confidence": 0.7,
+   "confidence": 0.85,
    "description": "",
    "end": "2027-12-31T00:00:00Z",
    "first_seen": "2026-11-20T02:20:53Z",
@@ -40370,7 +40398,7 @@
    "precision": "day",
    "section": "Availability",
    "series": "song-in-your-heart-promotion",
-   "source": "prediction:3y,spread=1d",
+   "source": "prediction:4y,spread=2d",
    "start": "2027-12-25T00:00:00Z",
    "status": "predicted",
    "tags": [
@@ -40406,7 +40434,7 @@
    "url": "https://mysingingmonsters.fandom.com/wiki/Rare_Whiz-bang"
   }
  ],
- "generated_at": "2026-12-21T21:04:52Z",
+ "generated_at": "2026-12-23T19:01:05Z",
  "roadmap": {
   "monsters": [
    {
@@ -67116,6 +67144,43 @@
    "status": "confirmed"
   },
   {
+   "confidence": 0.8,
+   "end": "2026-12-29T00:00:00Z",
+   "event": null,
+   "event_id": null,
+   "monster": "All Fire Expansion Monsters",
+   "source": "availability:Availability",
+   "start": "2026-12-23T00:00:00Z",
+   "status": "confirmed"
+  },
+  {
+   "confidence": 1.0,
+   "end": "2026-12-29T00:00:00Z",
+   "event": "Song in Your Heart (Promotion)",
+   "event_id": "song-in-your-heart-promotion-2026-12-23",
+   "monster": "All Seasonals",
+   "start": "2026-12-23T00:00:00Z",
+   "status": "confirmed"
+  },
+  {
+   "confidence": 1.0,
+   "end": "2026-12-29T00:00:00Z",
+   "event": "Making Merry (Promotion)",
+   "event_id": "making-merry-promotion-2026-12-23",
+   "monster": "Epic Yool",
+   "start": "2026-12-23T00:00:00Z",
+   "status": "confirmed"
+  },
+  {
+   "confidence": 1.0,
+   "end": "2026-12-29T00:00:00Z",
+   "event": "Making Merry (Promotion)",
+   "event_id": "making-merry-promotion-2026-12-23",
+   "monster": "Rare Yool",
+   "start": "2026-12-23T00:00:00Z",
+   "status": "confirmed"
+  },
+  {
    "confidence": 0.55,
    "end": "2026-12-31T00:00:00Z",
    "event": "Myth & Kin (Promotion)",
@@ -67130,15 +67195,6 @@
    "event": "Myth & Kin (Promotion)",
    "event_id": "myth-kin-promotion-2026-12-25-pred",
    "monster": "Seasonal Monsters/DoF",
-   "start": "2026-12-25T00:00:00Z",
-   "status": "predicted"
-  },
-  {
-   "confidence": 0.7,
-   "end": "2026-12-31T00:00:00Z",
-   "event": "Song in Your Heart (Promotion)",
-   "event_id": "song-in-your-heart-promotion-2026-12-25-pred",
-   "monster": "Seasonals",
    "start": "2026-12-25T00:00:00Z",
    "status": "predicted"
   },
@@ -69979,7 +70035,7 @@
   },
   {
    "confidence": 0.85,
-   "end": "2028-01-02T00:00:00Z",
+   "end": "2027-12-29T00:00:00Z",
    "event": "Making Merry (Promotion)",
    "event_id": "making-merry-promotion-2027-12-21-pred",
    "monster": "Epic Yool",
@@ -69988,7 +70044,7 @@
   },
   {
    "confidence": 0.85,
-   "end": "2028-01-02T00:00:00Z",
+   "end": "2027-12-29T00:00:00Z",
    "event": "Making Merry (Promotion)",
    "event_id": "making-merry-promotion-2027-12-21-pred",
    "monster": "Rare Yool",
@@ -70023,7 +70079,7 @@
    "status": "predicted"
   },
   {
-   "confidence": 0.7,
+   "confidence": 0.85,
    "end": "2027-12-31T00:00:00Z",
    "event": "Song in Your Heart (Promotion)",
    "event_id": "song-in-your-heart-promotion-2027-12-25-pred",
@@ -70043,9 +70099,9 @@
  ],
  "stats": {
   "announced": 1,
-  "availability_rows": 1637,
+  "availability_rows": 1640,
   "event_pages": 0,
-  "events": 1583,
+  "events": 1584,
   "monsters": 0,
   "sources": {
    "bbb": 10,
