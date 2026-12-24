@@ -34922,7 +34922,6 @@
    "end": "2026-11-24T00:00:00Z",
    "first_seen": "2026-11-19T20:40:32Z",
    "id": "mythterious-promotion-2026-11-19",
-   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/b/b2/EpicCherubbleIdle.gif/revision/latest?cb=20250514164829",
    "kind": "promotion",
    "monsters": [
     "Epic Cherubble"
@@ -34948,7 +34947,6 @@
    "end": "2026-11-24T00:00:00Z",
    "first_seen": "2026-11-19T20:40:32Z",
    "id": "out-of-season-spurrit-2026-11-19",
-   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/6/62/SpurritIdle.gif/revision/latest?cb=20241118024241",
    "kind": "outofseason",
    "monsters": [
     "Spurrit",
@@ -40434,7 +40432,7 @@
    "url": "https://mysingingmonsters.fandom.com/wiki/Rare_Whiz-bang"
   }
  ],
- "generated_at": "2026-12-23T19:01:05Z",
+ "generated_at": "2026-12-24T01:29:37Z",
  "roadmap": {
   "monsters": [
    {
