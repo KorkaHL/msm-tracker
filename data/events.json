@@ -34291,6 +34291,30 @@
   {
    "confidence": 1.0,
    "description": "",
+   "end": "2026-11-03T00:00:00Z",
+   "first_seen": "2026-12-25T18:44:12Z",
+   "id": "festival-of-yay-junior-2026-10-14",
+   "kind": "seasonal",
+   "monsters": [
+    "Punkleton/DoF"
+   ],
+   "occasion": "Festival of Yay Junior 2026",
+   "parent": "",
+   "precision": "day",
+   "section": "History",
+   "series": "festival-of-yay-junior",
+   "source": "Availability/DoF:History",
+   "start": "2026-10-14T00:00:00Z",
+   "status": "confirmed",
+   "tags": [
+    "monsters"
+   ],
+   "title": "Festival of Yay Junior",
+   "url": "https://mysingingmonsters.fandom.com/wiki/Festival_of_Yay_Junior"
+  },
+  {
+   "confidence": 1.0,
+   "description": "",
    "end": "2026-10-22T00:00:00Z",
    "first_seen": "1970-01-01T00:00:00Z",
    "id": "new-epic-introduction-2026-10-14",
@@ -35336,6 +35360,31 @@
   {
    "confidence": 1.0,
    "description": "",
+   "end": "2027-01-05T00:00:00Z",
+   "first_seen": "2026-12-25T18:44:12Z",
+   "id": "festival-of-yay-junior-2026-12-09",
+   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/a/ae/Yool_%28Young%29.png/revision/latest/scale-to-width-down/600?cb=20241030210839",
+   "kind": "seasonal",
+   "monsters": [
+    "Yool/DoF"
+   ],
+   "occasion": "Festival of Yay Junior 2026",
+   "parent": "",
+   "precision": "day",
+   "section": "History",
+   "series": "festival-of-yay-junior",
+   "source": "Availability/DoF:History",
+   "start": "2026-12-09T00:00:00Z",
+   "status": "confirmed",
+   "tags": [
+    "monsters"
+   ],
+   "title": "Festival of Yay Junior",
+   "url": "https://mysingingmonsters.fandom.com/wiki/Festival_of_Yay_Junior"
+  },
+  {
+   "confidence": 1.0,
+   "description": "",
    "end": "2026-12-15T00:00:00Z",
    "first_seen": "2026-12-10T18:17:00Z",
    "id": "making-merry-promotion-2026-12-09",
@@ -35384,30 +35433,6 @@
    ],
    "title": "New Epic Introduction",
    "url": "https://mysingingmonsters.fandom.com/wiki/Epic_Wimmzies"
-  },
-  {
-   "confidence": 0.7,
-   "description": "",
-   "end": "2027-01-08T00:00:00Z",
-   "first_seen": "2026-12-10T03:06:09Z",
-   "id": "festival-of-yay-junior-2026-12-10-pred",
-   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/a/ae/Yool_%28Young%29.png/revision/latest/scale-to-width-down/600?cb=20241030210839",
-   "kind": "seasonal",
-   "monsters": [
-    "Yool/DoF"
-   ],
-   "parent": "",
-   "precision": "day",
-   "section": "History",
-   "series": "festival-of-yay-junior",
-   "source": "prediction:3y,spread=5d",
-   "start": "2026-12-10T00:00:00Z",
-   "status": "predicted",
-   "tags": [
-    "monsters"
-   ],
-   "title": "Festival of Yay Junior",
-   "url": "https://mysingingmonsters.fandom.com/wiki/Festival_of_Yay_Junior"
   },
   {
    "confidence": 1.0,
@@ -35605,6 +35630,33 @@
    "confidence": 1.0,
    "description": "",
    "end": "2026-12-29T00:00:00Z",
+   "first_seen": "2026-12-25T18:44:12Z",
+   "id": "myth-kin-promotion-2026-12-23",
+   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/9/97/Festival_of_Yay_Element_%28DoF%29.png/revision/latest?cb=20250908204520",
+   "kind": "promotion",
+   "monsters": [
+    "All Seasonals",
+    "All Mythicals"
+   ],
+   "occasion": "'Myth & Kin' Promotion (Festival of Yay Junior 2026)",
+   "parent": "Festival of Yay Junior 2026",
+   "precision": "day",
+   "section": "History",
+   "series": "myth-kin-promotion",
+   "source": "Availability/DoF:History",
+   "start": "2026-12-23T00:00:00Z",
+   "status": "confirmed",
+   "tags": [
+    "monsters",
+    "promotion"
+   ],
+   "title": "Myth & Kin (Promotion)",
+   "url": "https://mysingingmonsters.fandom.com/wiki/Festival_of_Yay_Junior"
+  },
+  {
+   "confidence": 1.0,
+   "description": "",
+   "end": "2026-12-29T00:00:00Z",
    "first_seen": "2026-12-23T19:01:05Z",
    "id": "song-in-your-heart-promotion-2026-12-23",
    "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/e/ef/Festival_of_Yay_Element.png/revision/latest?cb=20221101151829",
@@ -35626,32 +35678,6 @@
    ],
    "title": "Song in Your Heart (Promotion)",
    "url": "https://mysingingmonsters.fandom.com/wiki/Festival_of_Yay"
-  },
-  {
-   "confidence": 0.55,
-   "description": "",
-   "end": "2026-12-31T00:00:00Z",
-   "first_seen": "1970-01-01T00:00:00Z",
-   "id": "myth-kin-promotion-2026-12-25-pred",
-   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/9/97/Festival_of_Yay_Element_%28DoF%29.png/revision/latest?cb=20250908204520",
-   "kind": "promotion",
-   "monsters": [
-    "Seasonal Monsters/DoF",
-    "Mythical Monsters/DoF"
-   ],
-   "parent": "Festival of Yay Junior 2024",
-   "precision": "day",
-   "section": "History",
-   "series": "myth-kin-promotion",
-   "source": "prediction:2y,spread=1d",
-   "start": "2026-12-25T00:00:00Z",
-   "status": "predicted",
-   "tags": [
-    "monsters",
-    "promotion"
-   ],
-   "title": "Myth & Kin (Promotion)",
-   "url": "https://mysingingmonsters.fandom.com/wiki/Festival_of_Yay_Junior"
   },
   {
    "confidence": 0.7,
@@ -40154,6 +40180,30 @@
    "url": "https://mysingingmonsters.fandom.com/wiki/Monculus"
   },
   {
+   "confidence": 0.51,
+   "description": "",
+   "end": "2028-01-05T00:00:00Z",
+   "first_seen": "2026-12-25T18:44:12Z",
+   "id": "festival-of-yay-junior-2027-12-09-pred",
+   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/a/ae/Yool_%28Young%29.png/revision/latest/scale-to-width-down/600?cb=20241030210839",
+   "kind": "seasonal",
+   "monsters": [
+    "Yool/DoF"
+   ],
+   "parent": "",
+   "precision": "day",
+   "section": "History",
+   "series": "festival-of-yay-junior",
+   "source": "prediction:4y,spread=58d",
+   "start": "2027-12-09T00:00:00Z",
+   "status": "predicted",
+   "tags": [
+    "monsters"
+   ],
+   "title": "Festival of Yay Junior",
+   "url": "https://mysingingmonsters.fandom.com/wiki/Festival_of_Yay_Junior"
+  },
+  {
    "confidence": 0.6,
    "description": "",
    "end": "2028-01-06T00:00:00Z",
@@ -40176,30 +40226,6 @@
    ],
    "title": "Festival of Yay",
    "url": "https://mysingingmonsters.fandom.com/wiki/Festival_of_Yay"
-  },
-  {
-   "confidence": 0.7,
-   "description": "",
-   "end": "2028-01-08T00:00:00Z",
-   "first_seen": "2026-11-05T01:28:32Z",
-   "id": "festival-of-yay-junior-2027-12-10-pred",
-   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/a/ae/Yool_%28Young%29.png/revision/latest/scale-to-width-down/600?cb=20241030210839",
-   "kind": "seasonal",
-   "monsters": [
-    "Yool/DoF"
-   ],
-   "parent": "",
-   "precision": "day",
-   "section": "History",
-   "series": "festival-of-yay-junior",
-   "source": "prediction:3y,spread=5d",
-   "start": "2027-12-10T00:00:00Z",
-   "status": "predicted",
-   "tags": [
-    "monsters"
-   ],
-   "title": "Festival of Yay Junior",
-   "url": "https://mysingingmonsters.fandom.com/wiki/Festival_of_Yay_Junior"
   },
   {
    "confidence": 0.55,
@@ -40356,11 +40382,11 @@
    "url": "https://mysingingmonsters.fandom.com/wiki/Seasonal_Monsters"
   },
   {
-   "confidence": 0.55,
+   "confidence": 0.7,
    "description": "",
-   "end": "2027-12-31T00:00:00Z",
-   "first_seen": "2026-11-20T02:20:53Z",
-   "id": "myth-kin-promotion-2027-12-25-pred",
+   "end": "2027-12-30T00:00:00Z",
+   "first_seen": "2026-12-25T18:44:12Z",
+   "id": "myth-kin-promotion-2027-12-24-pred",
    "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/9/97/Festival_of_Yay_Element_%28DoF%29.png/revision/latest?cb=20250908204520",
    "kind": "promotion",
    "monsters": [
@@ -40371,8 +40397,8 @@
    "precision": "day",
    "section": "History",
    "series": "myth-kin-promotion",
-   "source": "prediction:2y,spread=1d",
-   "start": "2027-12-25T00:00:00Z",
+   "source": "prediction:3y,spread=2d",
+   "start": "2027-12-24T00:00:00Z",
    "status": "predicted",
    "tags": [
     "monsters",
@@ -40432,7 +40458,7 @@
    "url": "https://mysingingmonsters.fandom.com/wiki/Rare_Whiz-bang"
   }
  ],
- "generated_at": "2026-12-24T01:29:37Z",
+ "generated_at": "2026-12-25T18:44:12Z",
  "roadmap": {
   "monsters": [
    {
@@ -66065,6 +66091,15 @@
   },
   {
    "confidence": 1.0,
+   "end": "2026-11-03T00:00:00Z",
+   "event": "Festival of Yay Junior",
+   "event_id": "festival-of-yay-junior-2026-10-14",
+   "monster": "Punkleton/DoF",
+   "start": "2026-10-14T00:00:00Z",
+   "status": "confirmed"
+  },
+  {
+   "confidence": 1.0,
    "end": "2026-11-12T00:00:00Z",
    "event": "Quintessence Amber Rerun",
    "event_id": "quintessence-amber-rerun-2026-10-14",
@@ -66832,6 +66867,15 @@
   },
   {
    "confidence": 1.0,
+   "end": "2027-01-05T00:00:00Z",
+   "event": "Festival of Yay Junior",
+   "event_id": "festival-of-yay-junior-2026-12-09",
+   "monster": "Yool/DoF",
+   "start": "2026-12-09T00:00:00Z",
+   "status": "confirmed"
+  },
+  {
+   "confidence": 1.0,
    "end": "2026-12-15T00:00:00Z",
    "event": "Holiday Looks (Promotion)",
    "event_id": "holiday-looks-promotion-2026-12-10",
@@ -67087,15 +67131,6 @@
    "status": "confirmed"
   },
   {
-   "confidence": 0.7,
-   "end": "2027-01-08T00:00:00Z",
-   "event": "Festival of Yay Junior",
-   "event_id": "festival-of-yay-junior-2026-12-10-pred",
-   "monster": "Yool/DoF",
-   "start": "2026-12-10T00:00:00Z",
-   "status": "predicted"
-  },
-  {
    "confidence": 0.55,
    "end": "2027-01-05T00:00:00Z",
    "event": "Festival of Yay (Promotion)",
@@ -67154,6 +67189,15 @@
   {
    "confidence": 1.0,
    "end": "2026-12-29T00:00:00Z",
+   "event": "Myth & Kin (Promotion)",
+   "event_id": "myth-kin-promotion-2026-12-23",
+   "monster": "All Mythicals",
+   "start": "2026-12-23T00:00:00Z",
+   "status": "confirmed"
+  },
+  {
+   "confidence": 1.0,
+   "end": "2026-12-29T00:00:00Z",
    "event": "Song in Your Heart (Promotion)",
    "event_id": "song-in-your-heart-promotion-2026-12-23",
    "monster": "All Seasonals",
@@ -67177,24 +67221,6 @@
    "monster": "Rare Yool",
    "start": "2026-12-23T00:00:00Z",
    "status": "confirmed"
-  },
-  {
-   "confidence": 0.55,
-   "end": "2026-12-31T00:00:00Z",
-   "event": "Myth & Kin (Promotion)",
-   "event_id": "myth-kin-promotion-2026-12-25-pred",
-   "monster": "Mythical Monsters/DoF",
-   "start": "2026-12-25T00:00:00Z",
-   "status": "predicted"
-  },
-  {
-   "confidence": 0.55,
-   "end": "2026-12-31T00:00:00Z",
-   "event": "Myth & Kin (Promotion)",
-   "event_id": "myth-kin-promotion-2026-12-25-pred",
-   "monster": "Seasonal Monsters/DoF",
-   "start": "2026-12-25T00:00:00Z",
-   "status": "predicted"
   },
   {
    "confidence": 0.7,
@@ -69951,20 +69977,20 @@
    "status": "predicted"
   },
   {
+   "confidence": 0.51,
+   "end": "2028-01-05T00:00:00Z",
+   "event": "Festival of Yay Junior",
+   "event_id": "festival-of-yay-junior-2027-12-09-pred",
+   "monster": "Yool/DoF",
+   "start": "2027-12-09T00:00:00Z",
+   "status": "predicted"
+  },
+  {
    "confidence": 0.6,
    "end": "2028-01-06T00:00:00Z",
    "event": "Festival of Yay",
    "event_id": "festival-of-yay-2027-12-10-pred",
    "monster": "Yool",
-   "start": "2027-12-10T00:00:00Z",
-   "status": "predicted"
-  },
-  {
-   "confidence": 0.7,
-   "end": "2028-01-08T00:00:00Z",
-   "event": "Festival of Yay Junior",
-   "event_id": "festival-of-yay-junior-2027-12-10-pred",
-   "monster": "Yool/DoF",
    "start": "2027-12-10T00:00:00Z",
    "status": "predicted"
   },
@@ -70059,21 +70085,21 @@
    "status": "predicted"
   },
   {
-   "confidence": 0.55,
-   "end": "2027-12-31T00:00:00Z",
+   "confidence": 0.7,
+   "end": "2027-12-30T00:00:00Z",
    "event": "Myth & Kin (Promotion)",
-   "event_id": "myth-kin-promotion-2027-12-25-pred",
+   "event_id": "myth-kin-promotion-2027-12-24-pred",
    "monster": "Mythical Monsters/DoF",
-   "start": "2027-12-25T00:00:00Z",
+   "start": "2027-12-24T00:00:00Z",
    "status": "predicted"
   },
   {
-   "confidence": 0.55,
-   "end": "2027-12-31T00:00:00Z",
+   "confidence": 0.7,
+   "end": "2027-12-30T00:00:00Z",
    "event": "Myth & Kin (Promotion)",
-   "event_id": "myth-kin-promotion-2027-12-25-pred",
+   "event_id": "myth-kin-promotion-2027-12-24-pred",
    "monster": "Seasonal Monsters/DoF",
-   "start": "2027-12-25T00:00:00Z",
+   "start": "2027-12-24T00:00:00Z",
    "status": "predicted"
   },
   {
@@ -70097,9 +70123,9 @@
  ],
  "stats": {
   "announced": 1,
-  "availability_rows": 1640,
+  "availability_rows": 1644,
   "event_pages": 0,
-  "events": 1584,
+  "events": 1585,
   "monsters": 0,
   "sources": {
    "bbb": 10,
