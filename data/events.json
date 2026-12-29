@@ -35679,29 +35679,32 @@
    "url": "https://mysingingmonsters.fandom.com/wiki/Festival_of_Yay"
   },
   {
-   "confidence": 0.7,
+   "confidence": 1.0,
    "description": "",
-   "end": "2027-01-03T00:00:00Z",
-   "first_seen": "1970-01-01T00:00:00Z",
-   "id": "out-of-season-whiz-bang-2026-12-29-pred",
-   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/7/75/RareWhiz-bangIdle.gif/revision/latest?cb=20240930024114",
+   "end": "2027-01-02T00:00:00Z",
+   "first_seen": "2026-12-29T17:17:42Z",
+   "id": "out-of-season-whiz-bang-2026-12-29",
+   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/7/76/Whiz-bangIdle.gif/revision/latest?cb=20240919235143",
    "kind": "outofseason",
    "monsters": [
-    "Rare Whiz-bang"
+    "Whiz-bang",
+    "Rare Whiz-bang",
+    "Epic Whiz-bang"
    ],
+   "occasion": "Out-of-Season",
    "parent": "",
    "precision": "day",
    "section": "Availability",
    "series": "out-of-season-whiz-bang",
-   "source": "prediction:3y,spread=5d",
+   "source": "Availability/Seasonal:Availability",
    "start": "2026-12-29T00:00:00Z",
-   "status": "predicted",
+   "status": "confirmed",
    "tags": [
     "monsters",
     "outofseason"
    ],
    "title": "Out-of-Season: Whiz-bang",
-   "url": "https://mysingingmonsters.fandom.com/wiki/Rare_Whiz-bang"
+   "url": "https://mysingingmonsters.fandom.com/wiki/Whiz-bang"
   },
   {
    "confidence": 1.0,
@@ -40432,9 +40435,9 @@
    "url": "https://mysingingmonsters.fandom.com/wiki/Seasonals"
   },
   {
-   "confidence": 0.7,
+   "confidence": 0.85,
    "description": "",
-   "end": "2028-01-03T00:00:00Z",
+   "end": "2028-01-02T00:00:00Z",
    "first_seen": "2026-11-24T02:14:35Z",
    "id": "out-of-season-whiz-bang-2027-12-29-pred",
    "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/7/75/RareWhiz-bangIdle.gif/revision/latest?cb=20240930024114",
@@ -40446,7 +40449,7 @@
    "precision": "day",
    "section": "Availability",
    "series": "out-of-season-whiz-bang",
-   "source": "prediction:3y,spread=5d",
+   "source": "prediction:4y,spread=5d",
    "start": "2027-12-29T00:00:00Z",
    "status": "predicted",
    "tags": [
@@ -40457,7 +40460,7 @@
    "url": "https://mysingingmonsters.fandom.com/wiki/Rare_Whiz-bang"
   }
  ],
- "generated_at": "2026-12-26T01:12:52Z",
+ "generated_at": "2026-12-29T17:17:42Z",
  "roadmap": {
   "monsters": [
    {
@@ -67222,13 +67225,31 @@
    "status": "confirmed"
   },
   {
-   "confidence": 0.7,
-   "end": "2027-01-03T00:00:00Z",
+   "confidence": 1.0,
+   "end": "2027-01-02T00:00:00Z",
    "event": "Out-of-Season: Whiz-bang",
-   "event_id": "out-of-season-whiz-bang-2026-12-29-pred",
+   "event_id": "out-of-season-whiz-bang-2026-12-29",
+   "monster": "Epic Whiz-bang",
+   "start": "2026-12-29T00:00:00Z",
+   "status": "confirmed"
+  },
+  {
+   "confidence": 1.0,
+   "end": "2027-01-02T00:00:00Z",
+   "event": "Out-of-Season: Whiz-bang",
+   "event_id": "out-of-season-whiz-bang-2026-12-29",
    "monster": "Rare Whiz-bang",
    "start": "2026-12-29T00:00:00Z",
-   "status": "predicted"
+   "status": "confirmed"
+  },
+  {
+   "confidence": 1.0,
+   "end": "2027-01-02T00:00:00Z",
+   "event": "Out-of-Season: Whiz-bang",
+   "event_id": "out-of-season-whiz-bang-2026-12-29",
+   "monster": "Whiz-bang",
+   "start": "2026-12-29T00:00:00Z",
+   "status": "confirmed"
   },
   {
    "confidence": 1.0,
@@ -70111,8 +70132,8 @@
    "status": "predicted"
   },
   {
-   "confidence": 0.7,
-   "end": "2028-01-03T00:00:00Z",
+   "confidence": 0.85,
+   "end": "2028-01-02T00:00:00Z",
    "event": "Out-of-Season: Whiz-bang",
    "event_id": "out-of-season-whiz-bang-2027-12-29-pred",
    "monster": "Rare Whiz-bang",
@@ -70122,7 +70143,7 @@
  ],
  "stats": {
   "announced": 1,
-  "availability_rows": 1644,
+  "availability_rows": 1645,
   "event_pages": 0,
   "events": 1585,
   "monsters": 0,
