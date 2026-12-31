@@ -34756,7 +34756,6 @@
    "end": "2026-12-01T00:00:00Z",
    "first_seen": "2026-12-02T02:37:47Z",
    "id": "mythical-event-promotion-2026-11-11",
-   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/b/be/Buzzinga_%28Young%29.png/revision/latest/scale-to-width-down/600?cb=20251206022030",
    "kind": "promotion",
    "monsters": [
     "Buzzinga/DoF"
@@ -35048,7 +35047,6 @@
    "end": "2026-12-01T00:00:00Z",
    "first_seen": "2026-11-19T20:40:32Z",
    "id": "new-epic-introduction-2026-11-25",
-   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/6/67/Epic_Gob_%28Playing%29.png/revision/latest?cb=20261118204648",
    "kind": "intro",
    "monsters": [
     "Epic Gob"
@@ -35073,7 +35071,6 @@
    "end": "2026-12-01T00:00:00Z",
    "first_seen": "2026-11-26T16:56:29Z",
    "id": "family-reunion-promotion-2026-11-26",
-   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/c/c8/Feast-Ember_Element.png/revision/latest?cb=20221101152101",
    "kind": "promotion",
    "monsters": [
     "All Fire Expansion Monsters"
@@ -35099,7 +35096,6 @@
    "end": "2026-12-01T00:00:00Z",
    "first_seen": "2026-11-26T16:56:29Z",
    "id": "quirky-turkeys-promotion-2026-11-26",
-   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/8/85/RareGobbleygourdIdle.gif/revision/latest?cb=20241104045814",
    "kind": "promotion",
    "monsters": [
     "Rare Gobbleygourd",
@@ -35126,7 +35122,6 @@
    "end": "2026-12-01T00:00:00Z",
    "first_seen": "2026-11-26T16:56:29Z",
    "id": "warm-hearts-promotion-2026-11-26",
-   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/3/3b/Fire_Haven_Map_Pin.png/revision/latest?cb=20240515182129",
    "kind": "promotion",
    "monsters": [
     "Fire Haven"
@@ -40460,7 +40455,7 @@
    "url": "https://mysingingmonsters.fandom.com/wiki/Rare_Whiz-bang"
   }
  ],
- "generated_at": "2026-12-29T17:17:42Z",
+ "generated_at": "2026-12-31T06:26:12Z",
  "roadmap": {
   "monsters": [
    {
@@ -40586,11 +40581,15 @@
     "when": ""
    },
    {
-    "text": "More Clubbox Acts will be released",
+    "text": "More Clubbox Acts will be released.",
     "when": ""
    },
    {
     "text": "More Elemental, Royal, and Astral Dipsters will be released.",
+    "when": ""
+   },
+   {
+    "text": "More Sticker Albums will be released.",
     "when": ""
    }
   ]
