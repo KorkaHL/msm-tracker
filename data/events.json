@@ -35493,31 +35493,6 @@
    "url": "https://mysingingmonsters.fandom.com/wiki/Albuquirky!"
   },
   {
-   "confidence": 0.55,
-   "description": "",
-   "end": "2027-01-05T00:00:00Z",
-   "first_seen": "1970-01-01T00:00:00Z",
-   "id": "festival-of-yay-promotion-2026-12-16-pred",
-   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/e/ef/Festival_of_Yay_Element.png/revision/latest?cb=20221101151829",
-   "kind": "promotion",
-   "monsters": [
-    "Epics"
-   ],
-   "parent": "",
-   "precision": "day",
-   "section": "Availability",
-   "series": "festival-of-yay-promotion",
-   "source": "prediction:2y,spread=0d",
-   "start": "2026-12-16T00:00:00Z",
-   "status": "predicted",
-   "tags": [
-    "monsters",
-    "promotion"
-   ],
-   "title": "Festival of Yay (Promotion)",
-   "url": "https://mysingingmonsters.fandom.com/wiki/Festival_of_Yay"
-  },
-  {
    "confidence": 1.0,
    "description": "",
    "end": "2026-12-22T00:00:00Z",
@@ -40453,9 +40428,311 @@
    ],
    "title": "Out-of-Season: Whiz-bang",
    "url": "https://mysingingmonsters.fandom.com/wiki/Rare_Whiz-bang"
+  },
+  {
+   "confidence": 1.0,
+   "description": "",
+   "end": "2028-01-16T00:00:00Z",
+   "first_seen": "2027-01-01T06:58:12Z",
+   "id": "out-of-season-hoola-2028-01-11-pred",
+   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/c/c2/HoolaIdle.gif/revision/latest?cb=20240915235918",
+   "kind": "outofseason",
+   "monsters": [
+    "Hoola",
+    "Rare Hoola"
+   ],
+   "parent": "",
+   "precision": "day",
+   "section": "Availability",
+   "series": "out-of-season-hoola",
+   "source": "prediction:8y,spread=6d",
+   "start": "2028-01-11T00:00:00Z",
+   "status": "predicted",
+   "tags": [
+    "monsters",
+    "outofseason"
+   ],
+   "title": "Out-of-Season: Hoola",
+   "url": "https://mysingingmonsters.fandom.com/wiki/Hoola"
+  },
+  {
+   "confidence": 0.55,
+   "description": "",
+   "end": "2028-01-17T00:00:00Z",
+   "first_seen": "2027-01-01T06:58:12Z",
+   "id": "out-of-season-hoola-dof-2028-01-12-pred",
+   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/3/3b/Hoola_%28Young%29.png/revision/latest/scale-to-width-down/600?cb=20260304213152",
+   "kind": "outofseason",
+   "monsters": [
+    "Hoola/DoF"
+   ],
+   "parent": "",
+   "precision": "day",
+   "section": "History",
+   "series": "out-of-season-hoola-dof",
+   "source": "prediction:2y,spread=6d",
+   "start": "2028-01-12T00:00:00Z",
+   "status": "predicted",
+   "tags": [
+    "monsters",
+    "outofseason"
+   ],
+   "title": "Out-of-Season: Hoola/DoF",
+   "url": "https://mysingingmonsters.fandom.com/wiki/Hoola/DoF"
+  },
+  {
+   "confidence": 0.55,
+   "description": "",
+   "end": "2028-01-23T00:00:00Z",
+   "first_seen": "2027-01-01T06:58:12Z",
+   "id": "making-waves-promotion-2028-01-15-pred",
+   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/7/7c/Natural_Monsters.png/revision/latest/scale-to-width-down/600?cb=20260609164627",
+   "kind": "promotion",
+   "monsters": [
+    "Natural Monsters"
+   ],
+   "parent": "",
+   "precision": "day",
+   "section": "Availability",
+   "series": "making-waves-promotion",
+   "source": "prediction:2y,spread=1d",
+   "start": "2028-01-15T00:00:00Z",
+   "status": "predicted",
+   "tags": [
+    "monsters",
+    "promotion"
+   ],
+   "title": "Making Waves (Promotion)",
+   "url": "https://mysingingmonsters.fandom.com/wiki/Natural_Monsters"
+  },
+  {
+   "confidence": 0.55,
+   "description": "",
+   "end": "2028-01-25T00:00:00Z",
+   "first_seen": "2027-01-01T06:58:12Z",
+   "id": "tidal-wave-promotion-2028-01-19-pred",
+   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/0/02/EntbratIdle.gif/revision/latest?cb=20241030032212",
+   "kind": "promotion",
+   "monsters": [
+    "Quad Element Monsters",
+    "Epic Monsters"
+   ],
+   "parent": "",
+   "precision": "day",
+   "section": "Availability",
+   "series": "tidal-wave-promotion",
+   "source": "prediction:2y,spread=2d",
+   "start": "2028-01-19T00:00:00Z",
+   "status": "predicted",
+   "tags": [
+    "monsters",
+    "promotion"
+   ],
+   "title": "Tidal Wave (Promotion)",
+   "url": "https://mysingingmonsters.fandom.com/wiki/Quad_Element_Monsters"
+  },
+  {
+   "confidence": 0.55,
+   "description": "",
+   "end": "2028-01-31T00:00:00Z",
+   "first_seen": "2027-01-01T06:58:12Z",
+   "id": "almost-in-season-promotion-2028-01-23-pred",
+   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/2/21/CarillongIdle.gif/revision/latest?cb=20241118024204",
+   "kind": "promotion",
+   "monsters": [
+    "Carillong"
+   ],
+   "parent": "",
+   "precision": "day",
+   "section": "Availability",
+   "series": "almost-in-season-promotion",
+   "source": "prediction:2y,spread=2d",
+   "start": "2028-01-23T00:00:00Z",
+   "status": "predicted",
+   "tags": [
+    "monsters",
+    "promotion"
+   ],
+   "title": "Almost in Season (Promotion)",
+   "url": "https://mysingingmonsters.fandom.com/wiki/Carillong"
+  },
+  {
+   "confidence": 0.55,
+   "description": "",
+   "end": "2028-01-29T00:00:00Z",
+   "first_seen": "2027-01-01T06:58:12Z",
+   "id": "first-water-promotion-2028-01-23-pred",
+   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/7/7c/Natural_Monsters.png/revision/latest/scale-to-width-down/600?cb=20260609164627",
+   "kind": "promotion",
+   "monsters": [
+    "Natural Monsters"
+   ],
+   "parent": "Crescendo Moon 2025",
+   "precision": "day",
+   "section": "Availability",
+   "series": "first-water-promotion",
+   "source": "prediction:2y,spread=1d",
+   "start": "2028-01-23T00:00:00Z",
+   "status": "predicted",
+   "tags": [
+    "monsters",
+    "promotion"
+   ],
+   "title": "First Water (Promotion)",
+   "url": "https://mysingingmonsters.fandom.com/wiki/Natural_Monsters"
+  },
+  {
+   "confidence": 0.55,
+   "description": "",
+   "end": "2028-02-01T00:00:00Z",
+   "first_seen": "2027-01-01T06:58:12Z",
+   "id": "a-rare-phase-promotion-2028-01-27-pred",
+   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/3/36/RareCarillongIdle.gif/revision/latest?cb=20250204214741",
+   "kind": "promotion",
+   "monsters": [
+    "Rare Carillong"
+   ],
+   "parent": "Crescendo Moon 2024",
+   "precision": "day",
+   "section": "Availability",
+   "series": "a-rare-phase-promotion",
+   "source": "prediction:2y,spread=9d",
+   "start": "2028-01-27T00:00:00Z",
+   "status": "predicted",
+   "tags": [
+    "monsters",
+    "promotion"
+   ],
+   "title": "A Rare Phase (Promotion)",
+   "url": "https://mysingingmonsters.fandom.com/wiki/Crescendo_Moon"
+  },
+  {
+   "confidence": 0.55,
+   "description": "",
+   "end": "2028-01-29T00:00:00Z",
+   "first_seen": "2027-01-01T06:58:12Z",
+   "id": "burds-of-a-further-promotion-2028-01-27-pred",
+   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/3/3e/RareScupsIdle.gif/revision/latest?cb=20241004024236",
+   "kind": "promotion",
+   "monsters": [
+    "Rare Scups"
+   ],
+   "parent": "Season of Love 2021",
+   "precision": "day",
+   "section": "Availability",
+   "series": "burds-of-a-further-promotion",
+   "source": "prediction:2y,spread=2d",
+   "start": "2028-01-27T00:00:00Z",
+   "status": "predicted",
+   "tags": [
+    "monsters",
+    "promotion"
+   ],
+   "title": "Burds of a Further (Promotion)",
+   "url": "https://mysingingmonsters.fandom.com/wiki/Rare_Scups"
+  },
+  {
+   "confidence": 0.51,
+   "description": "",
+   "end": "2028-02-12T00:00:00Z",
+   "first_seen": "2027-01-01T06:58:12Z",
+   "id": "crescendo-moon-2028-01-30-pred",
+   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/2/21/CarillongIdle.gif/revision/latest?cb=20241118024204",
+   "kind": "seasonal",
+   "monsters": [
+    "Carillong"
+   ],
+   "parent": "",
+   "precision": "day",
+   "section": "Availability",
+   "series": "crescendo-moon",
+   "source": "prediction:4y,spread=24d",
+   "start": "2028-01-30T00:00:00Z",
+   "status": "predicted",
+   "tags": [
+    "monsters"
+   ],
+   "title": "Crescendo Moon",
+   "url": "https://mysingingmonsters.fandom.com/wiki/Crescendo_Moon"
+  },
+  {
+   "confidence": 0.6,
+   "description": "",
+   "end": "2028-02-22T00:00:00Z",
+   "first_seen": "2027-01-01T06:58:12Z",
+   "id": "season-of-love-2028-02-02-pred",
+   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/7/71/SchmoochleIdle.gif/revision/latest?cb=20240915235811",
+   "kind": "seasonal",
+   "monsters": [
+    "Schmoochle"
+   ],
+   "parent": "",
+   "precision": "day",
+   "section": "Availability",
+   "series": "season-of-love",
+   "source": "prediction:11y,spread=20d",
+   "start": "2028-02-02T00:00:00Z",
+   "status": "predicted",
+   "tags": [
+    "monsters"
+   ],
+   "title": "Season of Love",
+   "url": "https://mysingingmonsters.fandom.com/wiki/Season_of_Love"
+  },
+  {
+   "confidence": 0.55,
+   "description": "",
+   "end": "2028-02-06T00:00:00Z",
+   "first_seen": "2027-01-01T06:58:12Z",
+   "id": "quirky-quartets-promotion-2028-02-04-pred",
+   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/3/36/RareNogginIdle.gif/revision/latest?cb=20241003190446",
+   "kind": "promotion",
+   "monsters": [
+    "Rare Noggin",
+    "Rare Quibble",
+    "Rare Stogg",
+    "Rare Barrb"
+   ],
+   "parent": "Season of Love 2025",
+   "precision": "day",
+   "section": "Availability",
+   "series": "quirky-quartets-promotion",
+   "source": "prediction:2y,spread=1d",
+   "start": "2028-02-04T00:00:00Z",
+   "status": "predicted",
+   "tags": [
+    "monsters",
+    "promotion"
+   ],
+   "title": "Quirky Quartets (Promotion)",
+   "url": "https://mysingingmonsters.fandom.com/wiki/Season_of_Love"
+  },
+  {
+   "confidence": 0.7,
+   "description": "",
+   "end": "2028-02-25T00:00:00Z",
+   "first_seen": "2027-01-01T06:58:12Z",
+   "id": "season-of-love-junior-2028-02-05-pred",
+   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/5/5a/Schmoochle_%28Young%29.png/revision/latest/scale-to-width-down/600?cb=20250511032154",
+   "kind": "seasonal",
+   "monsters": [
+    "Schmoochle/DoF"
+   ],
+   "parent": "",
+   "precision": "day",
+   "section": "History",
+   "series": "season-of-love-junior",
+   "source": "prediction:3y,spread=3d",
+   "start": "2028-02-05T00:00:00Z",
+   "status": "predicted",
+   "tags": [
+    "monsters"
+   ],
+   "title": "Season of Love Junior",
+   "url": "https://mysingingmonsters.fandom.com/wiki/Season_of_Love_Junior"
   }
  ],
- "generated_at": "2026-12-31T06:26:12Z",
+ "generated_at": "2027-01-01T06:58:12Z",
  "roadmap": {
   "monsters": [
    {
@@ -67132,15 +67409,6 @@
    "status": "confirmed"
   },
   {
-   "confidence": 0.55,
-   "end": "2027-01-05T00:00:00Z",
-   "event": "Festival of Yay (Promotion)",
-   "event_id": "festival-of-yay-promotion-2026-12-16-pred",
-   "monster": "Epics",
-   "start": "2026-12-16T00:00:00Z",
-   "status": "predicted"
-  },
-  {
    "confidence": 1.0,
    "end": "2026-12-22T00:00:00Z",
    "event": "New Rare Introduction",
@@ -70138,19 +70406,172 @@
    "monster": "Rare Whiz-bang",
    "start": "2027-12-29T00:00:00Z",
    "status": "predicted"
+  },
+  {
+   "confidence": 1.0,
+   "end": "2028-01-16T00:00:00Z",
+   "event": "Out-of-Season: Hoola",
+   "event_id": "out-of-season-hoola-2028-01-11-pred",
+   "monster": "Hoola",
+   "start": "2028-01-11T00:00:00Z",
+   "status": "predicted"
+  },
+  {
+   "confidence": 1.0,
+   "end": "2028-01-16T00:00:00Z",
+   "event": "Out-of-Season: Hoola",
+   "event_id": "out-of-season-hoola-2028-01-11-pred",
+   "monster": "Rare Hoola",
+   "start": "2028-01-11T00:00:00Z",
+   "status": "predicted"
+  },
+  {
+   "confidence": 0.55,
+   "end": "2028-01-17T00:00:00Z",
+   "event": "Out-of-Season: Hoola/DoF",
+   "event_id": "out-of-season-hoola-dof-2028-01-12-pred",
+   "monster": "Hoola/DoF",
+   "start": "2028-01-12T00:00:00Z",
+   "status": "predicted"
+  },
+  {
+   "confidence": 0.55,
+   "end": "2028-01-23T00:00:00Z",
+   "event": "Making Waves (Promotion)",
+   "event_id": "making-waves-promotion-2028-01-15-pred",
+   "monster": "Natural Monsters",
+   "start": "2028-01-15T00:00:00Z",
+   "status": "predicted"
+  },
+  {
+   "confidence": 0.55,
+   "end": "2028-01-25T00:00:00Z",
+   "event": "Tidal Wave (Promotion)",
+   "event_id": "tidal-wave-promotion-2028-01-19-pred",
+   "monster": "Epic Monsters",
+   "start": "2028-01-19T00:00:00Z",
+   "status": "predicted"
+  },
+  {
+   "confidence": 0.55,
+   "end": "2028-01-25T00:00:00Z",
+   "event": "Tidal Wave (Promotion)",
+   "event_id": "tidal-wave-promotion-2028-01-19-pred",
+   "monster": "Quad Element Monsters",
+   "start": "2028-01-19T00:00:00Z",
+   "status": "predicted"
+  },
+  {
+   "confidence": 0.55,
+   "end": "2028-01-31T00:00:00Z",
+   "event": "Almost in Season (Promotion)",
+   "event_id": "almost-in-season-promotion-2028-01-23-pred",
+   "monster": "Carillong",
+   "start": "2028-01-23T00:00:00Z",
+   "status": "predicted"
+  },
+  {
+   "confidence": 0.55,
+   "end": "2028-01-29T00:00:00Z",
+   "event": "First Water (Promotion)",
+   "event_id": "first-water-promotion-2028-01-23-pred",
+   "monster": "Natural Monsters",
+   "start": "2028-01-23T00:00:00Z",
+   "status": "predicted"
+  },
+  {
+   "confidence": 0.55,
+   "end": "2028-02-01T00:00:00Z",
+   "event": "A Rare Phase (Promotion)",
+   "event_id": "a-rare-phase-promotion-2028-01-27-pred",
+   "monster": "Rare Carillong",
+   "start": "2028-01-27T00:00:00Z",
+   "status": "predicted"
+  },
+  {
+   "confidence": 0.55,
+   "end": "2028-01-29T00:00:00Z",
+   "event": "Burds of a Further (Promotion)",
+   "event_id": "burds-of-a-further-promotion-2028-01-27-pred",
+   "monster": "Rare Scups",
+   "start": "2028-01-27T00:00:00Z",
+   "status": "predicted"
+  },
+  {
+   "confidence": 0.51,
+   "end": "2028-02-12T00:00:00Z",
+   "event": "Crescendo Moon",
+   "event_id": "crescendo-moon-2028-01-30-pred",
+   "monster": "Carillong",
+   "start": "2028-01-30T00:00:00Z",
+   "status": "predicted"
+  },
+  {
+   "confidence": 0.6,
+   "end": "2028-02-22T00:00:00Z",
+   "event": "Season of Love",
+   "event_id": "season-of-love-2028-02-02-pred",
+   "monster": "Schmoochle",
+   "start": "2028-02-02T00:00:00Z",
+   "status": "predicted"
+  },
+  {
+   "confidence": 0.55,
+   "end": "2028-02-06T00:00:00Z",
+   "event": "Quirky Quartets (Promotion)",
+   "event_id": "quirky-quartets-promotion-2028-02-04-pred",
+   "monster": "Rare Barrb",
+   "start": "2028-02-04T00:00:00Z",
+   "status": "predicted"
+  },
+  {
+   "confidence": 0.55,
+   "end": "2028-02-06T00:00:00Z",
+   "event": "Quirky Quartets (Promotion)",
+   "event_id": "quirky-quartets-promotion-2028-02-04-pred",
+   "monster": "Rare Noggin",
+   "start": "2028-02-04T00:00:00Z",
+   "status": "predicted"
+  },
+  {
+   "confidence": 0.55,
+   "end": "2028-02-06T00:00:00Z",
+   "event": "Quirky Quartets (Promotion)",
+   "event_id": "quirky-quartets-promotion-2028-02-04-pred",
+   "monster": "Rare Quibble",
+   "start": "2028-02-04T00:00:00Z",
+   "status": "predicted"
+  },
+  {
+   "confidence": 0.55,
+   "end": "2028-02-06T00:00:00Z",
+   "event": "Quirky Quartets (Promotion)",
+   "event_id": "quirky-quartets-promotion-2028-02-04-pred",
+   "monster": "Rare Stogg",
+   "start": "2028-02-04T00:00:00Z",
+   "status": "predicted"
+  },
+  {
+   "confidence": 0.7,
+   "end": "2028-02-25T00:00:00Z",
+   "event": "Season of Love Junior",
+   "event_id": "season-of-love-junior-2028-02-05-pred",
+   "monster": "Schmoochle/DoF",
+   "start": "2028-02-05T00:00:00Z",
+   "status": "predicted"
   }
  ],
  "stats": {
   "announced": 1,
   "availability_rows": 1645,
   "event_pages": 0,
-  "events": 1585,
+  "events": 1596,
   "monsters": 0,
   "sources": {
    "bbb": 10,
    "bluesky/mysingingmonsters.com": 44,
-   "history/2026": 0,
    "history/2027": 1,
+   "history/2028": 0,
    "posts": 74,
    "roadmap": 8,
    "steam": 20
