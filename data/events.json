@@ -35778,6 +35778,26 @@
    "url": "https://mysingingmonsters.fandom.com/wiki/Quad_Element_Monsters"
   },
   {
+   "confidence": 1.0,
+   "description": "A new content update will be released.",
+   "end": "2027-01-21T00:00:00Z",
+   "first_seen": "2027-01-02T16:18:15Z",
+   "id": "hist-2027-01-20-605779",
+   "kind": "update",
+   "monsters": [],
+   "open_ended": true,
+   "precision": "day",
+   "series": "new-content-update-will-be-released",
+   "source": "history:2027",
+   "start": "2027-01-20T00:00:00Z",
+   "status": "announced",
+   "tags": [
+    "update"
+   ],
+   "title": "New content update will be released",
+   "url": "https://mysingingmonsters.fandom.com/wiki/History/2027"
+  },
+  {
    "confidence": 0.55,
    "description": "",
    "end": "2027-01-31T00:00:00Z",
@@ -35878,28 +35898,62 @@
    "url": "https://mysingingmonsters.fandom.com/wiki/Rare_Scups"
   },
   {
-   "confidence": 0.51,
-   "description": "",
-   "end": "2027-02-12T00:00:00Z",
-   "first_seen": "1970-01-01T00:00:00Z",
-   "id": "crescendo-moon-2027-01-30-pred",
-   "image": "https://static.wikia.nocookie.net/mysingingmonsters/images/2/21/CarillongIdle.gif/revision/latest?cb=20241118024204",
-   "kind": "seasonal",
-   "monsters": [
-    "Carillong"
-   ],
-   "parent": "",
+   "confidence": 1.0,
+   "description": "Carillong will be released on another Island (which will be one of the following: Mythical Island, Paironormal Carnival, bbli$zard Island, and Magical Nexus).",
+   "end": "2027-01-28T00:00:00Z",
+   "first_seen": "2027-01-02T16:18:15Z",
+   "id": "hist-2027-01-27-42d732",
+   "kind": "other",
+   "monsters": [],
+   "open_ended": true,
    "precision": "day",
-   "section": "Availability",
+   "series": "carillong-will-be-released-on-another-island-which-will-be-o",
+   "source": "history:2027",
+   "start": "2027-01-27T00:00:00Z",
+   "status": "announced",
+   "tags": [
+    "island"
+   ],
+   "title": "Carillong will be released on another Island (which will be one of the following: Mythical",
+   "url": "https://mysingingmonsters.fandom.com/wiki/History/2027"
+  },
+  {
+   "confidence": 1.0,
+   "description": "The fifth Crescendo Moon will be celebrated.",
+   "end": "2027-01-28T00:00:00Z",
+   "first_seen": "2027-01-02T16:18:15Z",
+   "id": "hist-2027-01-27-0ef2ef",
+   "kind": "seasonal",
+   "monsters": [],
+   "open_ended": true,
+   "precision": "day",
    "series": "crescendo-moon",
-   "source": "prediction:4y,spread=24d",
-   "start": "2027-01-30T00:00:00Z",
-   "status": "predicted",
+   "source": "history:2027",
+   "start": "2027-01-27T00:00:00Z",
+   "status": "announced",
+   "tags": [],
+   "title": "Crescendo Moon",
+   "url": "https://mysingingmonsters.fandom.com/wiki/History/2027"
+  },
+  {
+   "confidence": 1.0,
+   "description": "A new Epic Monster will be released.",
+   "end": "2027-01-28T00:00:00Z",
+   "first_seen": "2027-01-02T16:18:15Z",
+   "id": "hist-2027-01-27-cd3610",
+   "kind": "other",
+   "monsters": [],
+   "open_ended": true,
+   "precision": "day",
+   "series": "new-epic-monster-will-be-released",
+   "source": "history:2027",
+   "start": "2027-01-27T00:00:00Z",
+   "status": "announced",
    "tags": [
     "monsters"
    ],
-   "title": "Crescendo Moon",
-   "url": "https://mysingingmonsters.fandom.com/wiki/Crescendo_Moon"
+   "title": "New Epic Monster will be released",
+   "url": "https://mysingingmonsters.fandom.com/wiki/History/2027"
   },
   {
    "confidence": 0.6,
@@ -40731,7 +40785,7 @@
    "url": "https://mysingingmonsters.fandom.com/wiki/Season_of_Love_Junior"
   }
  ],
- "generated_at": "2027-01-02T06:23:30Z",
+ "generated_at": "2027-01-02T16:18:15Z",
  "roadmap": {
   "monsters": [
    {
@@ -67608,15 +67662,6 @@
    "status": "predicted"
   },
   {
-   "confidence": 0.51,
-   "end": "2027-02-12T00:00:00Z",
-   "event": "Crescendo Moon",
-   "event_id": "crescendo-moon-2027-01-30-pred",
-   "monster": "Carillong",
-   "start": "2027-01-30T00:00:00Z",
-   "status": "predicted"
-  },
-  {
    "confidence": 0.6,
    "end": "2027-02-22T00:00:00Z",
    "event": "Season of Love",
@@ -70561,15 +70606,15 @@
   }
  ],
  "stats": {
-  "announced": 1,
+  "announced": 5,
   "availability_rows": 1645,
   "event_pages": 0,
-  "events": 1596,
+  "events": 1599,
   "monsters": 0,
   "sources": {
    "bbb": 10,
    "bluesky/mysingingmonsters.com": 44,
-   "history/2027": 1,
+   "history/2027": 5,
    "history/2028": 0,
    "posts": 74,
    "roadmap": 8,
